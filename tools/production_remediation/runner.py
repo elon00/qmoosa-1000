@@ -30,6 +30,9 @@ GENERIC_HASHES = {
     "src/qmoosa_core/rea_analysis.py": ("24900e19b5eddaed25c2aa82e838b3a5e8ca00c9", "rea_analysis.py"),
     "src/qmoosa_core/tokenomics_launchpad.py": ("808316f0c6c51cc54234e1a786fd8b14b1d3e5d7", "tokenomics.py"),
     "tests/test_reality_suite.py": ("ffd5139bb176b697c6f278b68a4a06db13755307", "generic_tests.py"),
+    "src/qmoosa_core/quicknode_rpc.py": ("06ff85e00d55270fe86e96004d0750e4050f167c", "quicknode_rpc.py"),
+    "src/qmoosa_core/agentic_chatbots.py": ("d1825465b25b91adbdcaf39c8bffc28bc1f5eb15", "agentic_chatbots.py"),
+    "src/qmoosa_core/multiwallet_qr.py": ("6a38a35385f849f5a611d1b875f7fac97e047bba", "multiwallet_qr.py"),
 }
 SOVEREIGN_HASHES = {
     "src/pqc_layer.py": ("0430497bcdf9f8f94eb5604cf5e16b78246779bf", "sovereign_pqc.py"),
@@ -138,6 +141,9 @@ def apply_repairs(root: Path) -> str:
     lines = requirements.read_text(encoding="utf-8-sig").splitlines()
     lines = [line for line in lines if not re.match(r"^\s*cryptography(?:\s|[<>=!~]|$)", line)]
     lines.append("cryptography==51.0.1")
+    if family == "generic":
+        lines.append("eth-utils==6.0.0")
+        (root / "tests/test_rpc_qr_regressions.py").write_bytes((TEMPLATES / "rpc_qr_tests.py.txt").read_bytes())
     requirements.write_text("\n".join(lines) + "\n", encoding="utf-8")
     deploy = root / ".github/workflows/testnet-mainnet-deploy.yml"
     if not deploy.is_file() or blob_sha(deploy.read_bytes()) != DEPLOY_HASH:
@@ -155,6 +161,7 @@ def apply_repairs(root: Path) -> str:
             "No implemented deployment adapter or independently verified deployment evidence",
             "NIST known-answer vector coverage and independent security review remain outstanding",
             "Runtime integration, persistence and complete implementation correspondence require verification",
+            "No live RPC-provider, model-provider or wallet-session evidence has been produced",
         ],
     }
     (root / "SECURITY_READINESS.json").write_text(json.dumps(readiness, indent=2) + "\n", encoding="utf-8")
@@ -230,6 +237,8 @@ def repair_one(item: dict) -> dict:
             # Stage only to inspect an exact immutable proposed tree; no commit or push.
             required(["git", "add", "-u"], root)
             required(["git", "add", "--", "SECURITY_READINESS.json", "tools/require_release_evidence.py", "pytest.ini"], root)
+            if result["family"] == "generic":
+                required(["git", "add", "--", "tests/test_rpc_qr_regressions.py"], root)
             changed = subprocess.check_output(["git", "diff", "--cached", "--name-only", "-z"], cwd=root).decode("utf-8").split("\0")
             entries = []
             for name in changed:

@@ -163,5 +163,5 @@ def test_existing_conway_evolution_and_qr_encoding():
     assert conway.generation == 1
     address = "0x" + "1" * 40
     assert MultiwalletQRGateway.generate_qr_payment_uri("ethereum", address, 1.5).startswith(
-        f"ethereum:{address}?value="
+        f"ethereum:{address}@1?value="
     )
