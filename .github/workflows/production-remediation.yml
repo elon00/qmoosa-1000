@@ -1,0 +1,65 @@
+name: Execute production source remediation
+
+on:
+  pull_request:
+    paths:
+      - "tools/production_remediation/**"
+      - ".github/workflows/production-remediation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-source-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    if: github.repository_owner == 'elon00' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.plan.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: plan
+        run: |
+          python - <<'PY'
+          import json, math, os
+          from pathlib import Path
+          data = json.loads(Path("tools/production_remediation/manifest.json").read_text())
+          matrix = list(range(math.ceil(len(data["repositories"]) / data["shard_size"])))
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              output.write("shards=" + json.dumps(matrix) + "\n")
+          PY
+
+  validate:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install fixed validation tools
+        run: python -m pip install pytest==9.1.1 ruff==0.16.2 cryptography==51.0.1
+      - name: Execute source repairs and full Python suites
+        run: python tools/production_remediation/runner.py --shard "${{ matrix.shard }}"
+      - name: Preserve complete validation and proposed patch evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: production-source-shard-${{ matrix.shard }}
+          path: production-results/
+          if-no-files-found: error
+          retention-days: 30

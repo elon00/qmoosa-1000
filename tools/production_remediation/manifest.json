@@ -1,0 +1,17 @@
+{
+  "owner": "elon00",
+  "stage": "pilot",
+  "shard_size": 1,
+  "repositories": [
+    {
+      "repo": "aardvark-payload-sniffer",
+      "pr": 11,
+      "head_sha": "285fb3b15400eb186e698c12797cf48f2dce7f90"
+    },
+    {
+      "repo": "afghanistan-sovereign-ai",
+      "pr": 11,
+      "head_sha": "bef2a9bf8a415e21c9a3fd0acfaf4292c5e1407a"
+    }
+  ]
+}
