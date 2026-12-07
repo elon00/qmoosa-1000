@@ -125,13 +125,14 @@ def apply_repairs(root: Path) -> str:
         raise ValueError("Existing pytest configuration requires review")
     configuration.write_bytes((TEMPLATES / "pytest.ini.txt").read_bytes())
     package_path = root / "package.json"
-    package = json.loads(package_path.read_text(encoding="utf-8"))
-    scripts = package.setdefault("scripts", {})
-    for key, command in list(scripts.items()):
-        if isinstance(command, str) and any(marker in command for marker in ("unittest", "pytest", "test_reality_suite.py", "reality_check_harness.py")):
-            scripts[key] = "python -m pytest -q"
-    scripts["test:python"] = "python -m pytest -q"
-    package_path.write_text(json.dumps(package, indent=2) + "\n", encoding="utf-8")
+    if package_path.is_file():
+        package = json.loads(package_path.read_text(encoding="utf-8"))
+        scripts = package.setdefault("scripts", {})
+        for key, command in list(scripts.items()):
+            if isinstance(command, str) and any(marker in command for marker in ("unittest", "pytest", "test_reality_suite.py", "reality_check_harness.py")):
+                scripts[key] = "python -m pytest -q"
+        scripts["test:python"] = "python -m pytest -q"
+        package_path.write_text(json.dumps(package, indent=2) + "\n", encoding="utf-8")
 
     requirements = root / "requirements.txt"
     lines = requirements.read_text(encoding="utf-8-sig").splitlines()
