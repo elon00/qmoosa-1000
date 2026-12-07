@@ -35,3 +35,24 @@ jobs:
       - name: Inspect exact dependency versions and declaration inheritance
         working-directory: ${{ runner.temp }}/docverify-inspection
         run: node "$GITHUB_WORKSPACE/tools/production_remediation/inspect_wallet_types.mjs"
+      - name: Inspect resolved nested Aptos wallet standard
+        working-directory: ${{ runner.temp }}/docverify-inspection
+        run: |
+          node - <<'JS'
+          const fs=require("fs"), path=require("path");
+          const root="node_modules/@aptos-labs/wallet-adapter-core/node_modules/@aptos-labs/wallet-standard";
+          console.log("NESTED_MANIFEST",fs.readFileSync(path.join(root,"package.json"),"utf8"));
+          function visit(dir) {
+            for(const item of fs.readdirSync(dir,{withFileTypes:true})) {
+              if(item.name==="node_modules") continue;
+              const full=path.join(dir,item.name);
+              if(item.isDirectory()) visit(full);
+              else if(item.name.endsWith(".d.ts")) {
+                const text=fs.readFileSync(full,"utf8");
+                if(/AptosWallet|WalletWithRequiredFeatures|WalletWithFeatures/.test(text))
+                  console.log("NESTED_DECLARATION",full,text.slice(0,18000));
+              }
+            }
+          }
+          visit(root);
+          JS
