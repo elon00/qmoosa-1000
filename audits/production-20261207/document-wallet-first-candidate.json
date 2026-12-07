@@ -1,0 +1,12 @@
+{
+  "production_ready": false,
+  "run_id": 47776667261,
+  "job_id": 146485462763,
+  "install": "PASS",
+  "npm_ci_reproducibility": "PASS",
+  "dependency_tree": "PASS",
+  "build": "FAIL",
+  "cause": "Adapter 10 removes Aptos Connect exports and exposes Petra Web replacements",
+  "source_of_fix": "https://github.com/aptos-labs/aptos-wallet-adapter/blob/main/apps/nextjs-example/src/components/WalletSelector.tsx",
+  "followup": "Migrate the original UI to documented Petra Web API names without casts or removed wallet journeys; rerun actual build before applying to the project"
+}
