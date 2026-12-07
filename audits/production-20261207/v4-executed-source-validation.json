@@ -1,0 +1,180 @@
+{
+  "result": {
+    "repo": "aardvark-payload-sniffer",
+    "pr": 11,
+    "head_sha": "285fb3b15400eb186e698c12797cf48f2dce7f90",
+    "observed_run": "47776667365",
+    "production_ready": false,
+    "version": 4,
+    "family": "generic",
+    "lint_fix": {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.11/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        ".",
+        "--fix",
+        "--extend-select",
+        "I,UP,EXE",
+        "--target-version",
+        "py311"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.043,
+      "output_sha256": "dfb07b12748aa872177e357c267d123773c61020a9a3de883985df0de5913666",
+      "tail": "Found 5 errors (5 fixed, 0 remaining).\n"
+    },
+    "lint": {
+      "command": [
+        "/Library/Frameworks/Python.framework/Versions/3.11/bin/python",
+        "-m",
+        "ruff",
+        "check",
+        ".",
+        "--extend-select",
+        "I,UP,EXE",
+        "--target-version",
+        "py311"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.032,
+      "output_sha256": "82b3e6a6c090a57601d22943bd23fca9218d1031dbe5a7b754092f9a156b4f18",
+      "tail": "All checks passed!\n"
+    },
+    "tests": {
+      "command": [
+        "/Users/runner/work/_temp/qmoosa-validation-envs/8b90c71b97e53e58ef45d3fb918632f1fd506a78cdb0059f5060f460c1262bd8/bin/python",
+        "-m",
+        "pytest",
+        "-q",
+        "--import-mode=importlib"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 35.535,
+      "output_sha256": "619f4bae1e387944d41e9bf154a5741c12944748484d04dd02e4d8618a62d3ba",
+      "tail": "..............................................................           [100%]\n62 passed in 35.32s\n"
+    },
+    "dependency_consistency": {
+      "command": [
+        "/Users/runner/work/_temp/qmoosa-validation-envs/8b90c71b97e53e58ef45d3fb918632f1fd506a78cdb0059f5060f460c1262bd8/bin/python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.314,
+      "output_sha256": "9261363b733079a641c2e4cc9bc46ffa1d8336945a87f807b6cf68847dbc9b09",
+      "tail": "No broken requirements found.\n"
+    },
+    "python_version": "Python 3.11.9",
+    "crypto_version": "51.0.1",
+    "entries": [
+      {
+        "path": ".github/workflows/codeql_reality_gate.yml",
+        "mode": "100644",
+        "sha": "eab8668180e0b838a2ae09d9f6eaee45057f994d"
+      },
+      {
+        "path": ".github/workflows/dapp-ci.yml",
+        "mode": "100644",
+        "sha": "fa4aca420333d518b7e269d379f974ff4cdcc265"
+      },
+      {
+        "path": ".github/workflows/global-readiness.yml",
+        "mode": "100644",
+        "sha": "48f063de2f5ae8a106a54655b237ec32d354f5f4"
+      },
+      {
+        "path": ".github/workflows/testnet-mainnet-deploy.yml",
+        "mode": "100644",
+        "sha": "879a4f337681d180b2ecb83612eb6f966cdadf2f"
+      },
+      {
+        "path": "SECURITY_READINESS.json",
+        "mode": "100644",
+        "sha": "495fed82cc84502e62d2b328e6c211c863488de1"
+      },
+      {
+        "path": "pytest.ini",
+        "mode": "100644",
+        "sha": "d5a7e9503eeb1ea9872a8d71e2f4673c6dcd93c8"
+      },
+      {
+        "path": "requirements.txt",
+        "mode": "100644",
+        "sha": "76c7b53b024836272ed041b9997c7f445f2b4e13"
+      },
+      {
+        "path": "src/qmoosa_core/agentic_chatbots.py",
+        "mode": "100644",
+        "sha": "8f1030b2b23e8ef87ebf334b145d550f2fb3adcb"
+      },
+      {
+        "path": "src/qmoosa_core/conway.py",
+        "mode": "100644",
+        "sha": "6677958cf516e5511829f301f3621c955956fb83"
+      },
+      {
+        "path": "src/qmoosa_core/multiwallet_qr.py",
+        "mode": "100644",
+        "sha": "3794015575f83d2b4bd0e0fb5826214aea26ccce"
+      },
+      {
+        "path": "src/qmoosa_core/pqc.py",
+        "mode": "100644",
+        "sha": "9669372136b0222f1e6f74820efaa7f2e90a4565"
+      },
+      {
+        "path": "src/qmoosa_core/quicknode_rpc.py",
+        "mode": "100644",
+        "sha": "2481ef03c506994e006e312481537517fd338a2c"
+      },
+      {
+        "path": "src/qmoosa_core/raven_rsi.py",
+        "mode": "100644",
+        "sha": "4639a1625890c9c80778633b1e85ecb358c83ce2"
+      },
+      {
+        "path": "src/qmoosa_core/rea_analysis.py",
+        "mode": "100644",
+        "sha": "891692bad7055deb1a61e111d9b7134072430a94"
+      },
+      {
+        "path": "src/qmoosa_core/tokenomics_launchpad.py",
+        "mode": "100644",
+        "sha": "d8145c645b42a0cdce646ff3bdcff9cc8ce88a1d"
+      },
+      {
+        "path": "src/qmoosa_core/x402_bazaar.py",
+        "mode": "100644",
+        "sha": "6aa6012488cd03b453a2a9eeba1c9dfafb5b5b8e"
+      },
+      {
+        "path": "tests/test_reality_suite.py",
+        "mode": "100644",
+        "sha": "88458f25b5282f1c16e12619c71783e6e199c530"
+      },
+      {
+        "path": "tests/test_rpc_qr_regressions.py",
+        "mode": "100644",
+        "sha": "510314fe710313b133e0935188032912478b7eae"
+      },
+      {
+        "path": "tests/test_tokenomics_edges.py",
+        "mode": "100644",
+        "sha": "9828b614ebfd95ff42eeee4ca950558327cc5054"
+      },
+      {
+        "path": "tools/require_release_evidence.py",
+        "mode": "100644",
+        "sha": "95595954cfdbc25123b8124e42d781202d4b00d6"
+      }
+    ],
+    "patch_sha256": "c80b4aaa57946bf579cd52d0fae49cbcf99f7b1f2e4c1afae122d107d8f91ec1",
+    "status": "VALIDATED_PROPOSED_PATCH"
+  },
+  "run_id": 47776667365,
+  "job_id": 146501350159,
+  "code_matches_published_followup": true
+}

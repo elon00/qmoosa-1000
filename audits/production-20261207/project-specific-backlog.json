@@ -46,8 +46,15 @@
         }
       ],
       "candidate": {
-        "run_url": "https://github.com/elon00/qmoosa-1000/actions/runs/47776667261",
-        "status": "BUILD_CANDIDATE_QUEUED_AT_LAST_OBSERVATION",
+        "first_run_id": 47776667261,
+        "first_result": "BUILD_FAILED_REMOVED_APTOS_CONNECT_EXPORTS",
+        "passed": [
+          "npm install",
+          "reproducible npm ci",
+          "dependency consistency"
+        ],
+        "followup_head": "2ec8617bfd4a10d1d02412aab5005ec11a452cdc",
+        "followup_status": "PENDING_EXECUTED_BUILD",
         "applied_to_project": false
       }
     },

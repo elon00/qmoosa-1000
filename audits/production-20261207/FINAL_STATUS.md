@@ -36,7 +36,7 @@ The generic in-memory policy shares one fixed annual emission budget across repe
 | Shared registry model | 19 theorems, semantic audit of 140 declarations, fresh Lean-kernel replay executed; model source is unchanged by later documentation/binding-workflow edits | [Lean reference run](https://github.com/elon00/entropy/actions/runs/47768808307) |
 | Actual Solidity registry contract | 11 tests passed, including two fuzz properties with 256 runs each | [Foundry reference run](https://github.com/elon00/entropy/actions/runs/47768808407) |
 
-The large Python count repeats two shared suites across repository snapshots; it is not a count of unique independent security properties. The 62-case follow-up result does not mean all 405 current-head CI runs have completed.
+The large Python count repeats two shared suites across repository snapshots; it is not a count of unique independent security properties. The 62-case follow-up result does not mean all 405 current-head CI runs have completed. The coordinator's exact-source version-four validation also completed successfully with Ruff and pip consistency: https://github.com/elon00/qmoosa-1000/actions/runs/47776667365. Its emission source, added regression file and global workflow blobs match those published to the generic repositories.
 
 The registry abstraction is manually mapped to exact contract blob `92bb58f426d25705bd79c047cd645b111cba58b3`. It is not a Solidity/EVM-bytecode refinement or a formal TLS proof. A constructed locked-state test does not establish a reachable reentrancy attack. Fresh replay uses the Lean kernel; no external independent verifier or independent security audit is claimed.
 
@@ -81,7 +81,7 @@ Do not include any token or password in diagnostic output.
 3. Real settlement/finality validation, replay/idempotency state, persistent transactional accounting, deployed contract identity and complete wallet/provider/user journeys require implementation and evidence.
 4. NIST known-answer coverage, reproducible complete dependency locks/SBOM and independent security review remain release gates.
 5. The 71 project-specific repositories retain source, dependency, Dart/Motoko/Rust/TypeScript or release-evidence blockers. Their failure evidence is indexed in [project-specific-backlog.json](https://github.com/elon00/qmoosa-1000/blob/audit/production-rollout-20261207-f9f43bb/audits/production-20261207/project-specific-backlog.json).
-6. The Aptos document-wallet dependency candidate is prepared but has not been applied to its project without executed build evidence. Its candidate execution remains separate from a production claim.
+6. The Aptos document-wallet dependency candidate has not been applied to the project. Its first candidate passed install, reproducible npm ci and dependency consistency but failed the actual build on removed adapter exports. A follow-up migrates the UI to the official Petra Web APIs and requires a new executed build before application.
 
 ## Records and ongoing checks
 
