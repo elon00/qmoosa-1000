@@ -1,0 +1,4745 @@
+{
+  "owner": "elon00",
+  "production_certification": false,
+  "repositories": [
+    {
+      "repo": "magical-garbage",
+      "pr": 11,
+      "expected_head": "e0ed0ce118c00c1adac37f627f9753c85383bae4",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "bountyhunter-os",
+      "pr": 26,
+      "expected_head": "437b9f0029d21dcb41ea9fd7e5837bfd1cba17ba",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "DocumentVerification999",
+      "pr": 7,
+      "expected_head": "beaac3f418975377219e5f5cf2e106ef1103b428",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "crypto-token-bridge",
+      "pr": 7,
+      "expected_head": "24f9dd93cc37d9442b9c00ab11c683d09bd3cb85",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "lattice",
+      "pr": 6,
+      "expected_head": "c6adcf8e25f2edbdb3aec994e71a10d9981629ba",
+      "scope": "REGISTRY_MODEL",
+      "release_hold": true
+    },
+    {
+      "repo": "entropy",
+      "pr": 6,
+      "expected_head": "7e1b329ddd5d8a737297f1ea17ea5183437c2efc",
+      "scope": "REGISTRY_MODEL",
+      "release_hold": true
+    },
+    {
+      "repo": "qain-project",
+      "pr": 10,
+      "expected_head": "c848ad6e104e44e7c9ba09660cef24fc66d356e3",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "my_yellow_project",
+      "pr": 7,
+      "expected_head": "65369e8142138fc1aa3471c34ebe2e9564b073bf",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qec_martin",
+      "pr": 4,
+      "expected_head": "8ab326b25c5fb6c3d4e86ce92b640facffc11da0",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qicp-equality",
+      "pr": 13,
+      "expected_head": "5209ccc971cce1d545c5f521db77f33aa9e82b5d",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "plonky",
+      "pr": 15,
+      "expected_head": "e17601e36c81bd6d01fdca3c8be7bcd06e631d83",
+      "scope": "REGISTRY_MODEL",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-amm-dashboard",
+      "pr": 7,
+      "expected_head": "e4e263306342bf210e4d20b39c6ce7baad586122",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-amm-tests",
+      "pr": 7,
+      "expected_head": "1a1d699e9df9c3974dd9a93a8a254274297611d7",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-bot",
+      "pr": 13,
+      "expected_head": "68b5a9a92494f68b2b44face5d7dae9b48d89181",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-amm-protocol",
+      "pr": 8,
+      "expected_head": "e124506ffb95b26d9596d20738c763fa62d9470f",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-botchain",
+      "pr": 9,
+      "expected_head": "c3abdcf27539eaf53a0a74b72c2e7a27c9baadf2",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-crosschain-tests",
+      "pr": 7,
+      "expected_head": "4ec2778f796bc15c05240b1def428a063bb4955a",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-crosschain-protocol",
+      "pr": 7,
+      "expected_head": "ef4bba9cc8ffa5ba7f03e1d86facf0e9df0d2509",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-deep-tech-ai-quantum-platform",
+      "pr": 95,
+      "expected_head": "36aeb6869ffe53f3d75722ea09ea1180a2ef0c06",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-equality",
+      "pr": 15,
+      "expected_head": "a98fc18d792007f4c0af970d8f9750a67360cf27",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-exchange",
+      "pr": 8,
+      "expected_head": "2a59c2da22fb7140f398ed50efb1cf5ffa941aff",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-derivatives-tests",
+      "pr": 7,
+      "expected_head": "248dffdf8db17a6c8d1dfd24608bf1c20425b3e8",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-fixflow",
+      "pr": 7,
+      "expected_head": "9976fb59ca5fc795033c884b41257cb81c2d15e8",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-dex-aggregator-tests",
+      "pr": 7,
+      "expected_head": "64f6c454317a2ec3d707b03049427a370dc97ef8",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-flashloan-tests",
+      "pr": 7,
+      "expected_head": "5416d3641028bf4699d4c643d5c7938af2cfbd37",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-governance-tests",
+      "pr": 7,
+      "expected_head": "f442c7b797eb607632b928bc8a0169fbff6b2453",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-governance-protocol",
+      "pr": 7,
+      "expected_head": "071d09f38b929f8d08ff6ca99d9e66033c3360e1",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-portfolio-controller",
+      "pr": 7,
+      "expected_head": "06f2bc8a0dd51a080df7c9cd431e4a1d608b74de",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-pi",
+      "pr": 20,
+      "expected_head": "ee8e2c60b112c9223754b2af4c6781963955c1d6",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-pqc-hybrid-tls-tests",
+      "pr": 10,
+      "expected_head": "6243583d4a1b86e54b0a972df5aae19d3d7d3270",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-pqc-hybrid-tls-engine",
+      "pr": 10,
+      "expected_head": "44291dd10e9de7eef53dc860fc00faae4149d94b",
+      "scope": "TLS_AND_REGISTRY",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-pqc-mldsa-tests",
+      "pr": 7,
+      "expected_head": "94b2405f75497dfc8c3bae7687ca739540858977",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-pqc-mlkem-dashboard",
+      "pr": 8,
+      "expected_head": "f5f09b0e7972de542ac08730ffa865cd25bc01f7",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-pqc-mlkem-tests",
+      "pr": 8,
+      "expected_head": "59a8919b8433144d192bdd8b28cb86c1dd8546ba",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-pqs",
+      "pr": 17,
+      "expected_head": "ceee1a63985a307ae90ac983b2224a532ebc6b4f",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-real-estate",
+      "pr": 8,
+      "expected_head": "af30918758fc44f32f7015a3a9405c497a047c13",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-stablecoin-protocol",
+      "pr": 7,
+      "expected_head": "af023a1c8fa521b61a90ab37c085bd8152e0910b",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-secret-private-compute",
+      "pr": 7,
+      "expected_head": "f321f29769f47e476746a4b246b92f17edd17beb",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-yield-tests",
+      "pr": 7,
+      "expected_head": "3b49fb2f14b73e70bd18ae5dc422918da390fcfd",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-zk-groth16-dashboard",
+      "pr": 8,
+      "expected_head": "bdbd384a332f81298a6c705312e4a496c5547db1",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-zk-groth16-tests",
+      "pr": 7,
+      "expected_head": "c37743647e1e9af90bcd45ae2560499dbcd9992a",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qstellar",
+      "pr": 7,
+      "expected_head": "4a8deaaa52e279b47325c67f0bd240a32665684b",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-synthetics-protocol",
+      "pr": 8,
+      "expected_head": "e053633cf5d08b918052cbf82eed82d1081cc87c",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qton",
+      "pr": 24,
+      "expected_head": "51ed79e27868560d92ec2e494beff1139680c11f",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "Quantum-Project1",
+      "pr": 12,
+      "expected_head": "52e58e295a5696691a37dbc373ae86e613eb6d15",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "Quantum-Project2",
+      "pr": 15,
+      "expected_head": "48fb88abb2de0d8b5b1136df2d29fad3e5ffc54a",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "quantum-ppts",
+      "pr": 8,
+      "expected_head": "f7f4ae09a9eb7844e528306645eaf6e84811bcc2",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "solutionai",
+      "pr": 11,
+      "expected_head": "e2d694bb14c78cd5c31580cb844388fda5292c58",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "solving_dwave.ipynb",
+      "pr": 7,
+      "expected_head": "bbfe44bc8616b7190a90feda2135f46df46a4ad1",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "solving_dwave.ipynb.",
+      "pr": 6,
+      "expected_head": "b9773995f5ed08c3697d69cb8cca4af6b1ec036e",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "uhi-icp-protocol",
+      "pr": 8,
+      "expected_head": "b0ecd57d6076463998a20c197340cfe17477da0a",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "uhi-celo-protocol",
+      "pr": 8,
+      "expected_head": "4dc459881fc1a229df1b134f9f5d45716b5dc1e3",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "techmonk",
+      "pr": 7,
+      "expected_head": "04cf16980f1b3dbc7dd8004a6e2677c50ac80db3",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "vo-solutionai",
+      "pr": 7,
+      "expected_head": "9e127257bfaa0af5be82c9df4fd00132df129306",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "xdc-launchpad",
+      "pr": 9,
+      "expected_head": "c7fbd658805791fc65c47ff066e17ae0093d1029",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "simulation-theory",
+      "pr": 1,
+      "expected_head": "b5f035cef6d7f93caaaf68e9bb4a3a84ee09b01d",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "hircus-fault-tolerant-node",
+      "pr": 11,
+      "expected_head": "9aa52df03e2a09f494c90f3aa42e55a58faadbf6",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "retina-photoreceptor-grid",
+      "pr": 11,
+      "expected_head": "f4d2a3d7cb245a9ef5ff05a956557cc715c2f370",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "orcina-pod-coordinator",
+      "pr": 11,
+      "expected_head": "ce8e1f3774af5b08718b7ec15365e3323d9039cf",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "melanocetus-black-angler",
+      "pr": 11,
+      "expected_head": "2719810b932f6b031536e3246b383923ca607bba",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "lemur-arbiter-runtime",
+      "pr": 11,
+      "expected_head": "4ca6a6317583036719c168f91f0b0936c1f9eb66",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "poseidon-flow-control",
+      "pr": 11,
+      "expected_head": "40cb2b55c4a2bc5b0d94e782c9cfd40a66e38e6c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "galileo-jovian-relay",
+      "pr": 11,
+      "expected_head": "74e85c15d7ad8b3c9d8598b6622dc8e94423b827",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "proprioception-kinematic",
+      "pr": 11,
+      "expected_head": "89c1b1c26659e0e44276a283f1e6f9296dd90e19",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hammerhead-wide-vision",
+      "pr": 11,
+      "expected_head": "d2b4aed2c2ce20e51c7135ab10a27a2ee220ead1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "pangolin-scaled-shield",
+      "pr": 11,
+      "expected_head": "9828730ff37aecea73502ebe63db5d7f8573fe90",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "gateway-lunar-station-bus",
+      "pr": 11,
+      "expected_head": "d2b6d150964c3d13196e5d327c7623ece571de3b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "horus-eye-visualizer",
+      "pr": 11,
+      "expected_head": "52362d1c692fd5a11718e1e7fb3c4021d897ce2c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "quark-gluon-plasma-pool",
+      "pr": 11,
+      "expected_head": "1d3a276b35f58efcdd029e96a2993373f2bf7010",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "gyps-carrion-cleaner",
+      "pr": 11,
+      "expected_head": "53391c9524657c5f70ffaad77d47c5cb8dff2c73",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "gorilla-monolithic-engine",
+      "pr": 11,
+      "expected_head": "477d4011542af5ae4cf67038f4aeb7bf875ab2d9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "phoenicopterus-filter-pool",
+      "pr": 11,
+      "expected_head": "933ebcd70e377b50fac62c71ab10530d6538d28e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "odin-runic-scripting",
+      "pr": 11,
+      "expected_head": "411c11544708555e5fa4ac609573a6a206921940",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hadron-collider-stress-test",
+      "pr": 11,
+      "expected_head": "55e1a5bc1a9848f9558e6fbd83ed5e3264e4d1de",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "panthera-uncia-ice-sharding",
+      "pr": 11,
+      "expected_head": "043c018d87d086abb72b562734c03d3b8b88a19e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "nemesis-slashing-protocol",
+      "pr": 11,
+      "expected_head": "d83b35a7675ee92a925787044bff494bc7c9b368",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "merops-bee-eater-filter",
+      "pr": 11,
+      "expected_head": "255f978b0c81d06e31f18253235b30580f5d4285",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "kraken-multi-tentacle-rpc",
+      "pr": 11,
+      "expected_head": "88ad43365afe03a24b51ae40acaba16fdf0f7f21",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hades-shadow-ledger",
+      "pr": 11,
+      "expected_head": "4928f44cd532a074560b89cf9c5e10872823f901",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "mandrill-spectral-monitor",
+      "pr": 11,
+      "expected_head": "458626f7ed94783eab5864d75e8b5e14592ce86d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "pandion-osprey-fisher",
+      "pr": 11,
+      "expected_head": "f098756b554821c201dc44d4b854648eb289dbfb",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "pterois-lionfish-spikes",
+      "pr": 11,
+      "expected_head": "92efd636f26880758b7c86636af3108e6048d9c2",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "supersymmetry-partner-key",
+      "pr": 11,
+      "expected_head": "4f66a769e7d00ee3eeb865102ff5f973ec69040e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "raphe-nuclei-serotonin",
+      "pr": 11,
+      "expected_head": "b61b575f24dc4e7eb5f25138d435e6e50079ff59",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "nautilus-spiral-crypto",
+      "pr": 11,
+      "expected_head": "aea713b8c5a62b70da67edeadfdc114e66d3afd3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "heisenberg-uncertainty-state",
+      "pr": 11,
+      "expected_head": "f8454bbfc84335edf09d4f9f8c2ad287771a5b18",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "larus-shoreline-gateway",
+      "pr": 11,
+      "expected_head": "75338f2c8445d81b89ae41bba09a6e3704118d5c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "mars-orbital-relay",
+      "pr": 11,
+      "expected_head": "b2089c87e780ccadb3b2232e3efdac1ea244d28e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "lynx-optics-indexer",
+      "pr": 11,
+      "expected_head": "46257ee30938814ac772469b4d2a11087cdba4fd",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "mustela-tunnel-proxy",
+      "pr": 11,
+      "expected_head": "d006eb72769600e90b8ff559a804d3f11013d729",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "poincare-disk-embedding",
+      "pr": 11,
+      "expected_head": "0dbb7422b40b7a6fe03129cbb0b37b80780e5cfe",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "jaguar-jungle-router",
+      "pr": 11,
+      "expected_head": "caf465589acae4c778237b90e709dbb75f064ada",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "sepia-cuttlefish-camouflage",
+      "pr": 11,
+      "expected_head": "85d1f24bc1c1258652c8e29eb3f56e0332192998",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ocular-cybernetic-hud",
+      "pr": 11,
+      "expected_head": "eb37a13a41cc23c9e5be2a028f6d4bf215ad8b27",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "kitsune-nine-tail-morpher",
+      "pr": 11,
+      "expected_head": "70dc90abf9c05510a8f6a18947fafd37898d0456",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "giraffa-stratosphere-oracle",
+      "pr": 11,
+      "expected_head": "6175755ce3164a31b1ab596026b2cc91dbaea599",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "motacilla-wagtail-pacer",
+      "pr": 11,
+      "expected_head": "b7c479e28532c07fb451ea8bd0cc7102617c90eb",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "saturn-ring-sharder",
+      "pr": 11,
+      "expected_head": "6e33b762db830b6b0379be9486fa0a3f0be7133d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "schrodinger-superposition-tx",
+      "pr": 11,
+      "expected_head": "52faf492ccf802f4bc52f1fb9d4a292d18daf0ef",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "meerkat-sentinel-swarm",
+      "pr": 11,
+      "expected_head": "02b3387274c070215cc9c6d924207dccae73cdbc",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "polecat-binary-dissector",
+      "pr": 11,
+      "expected_head": "9bb0d73c8cebf4dd6a94a6b1416b39c6068b9a11",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "lovelace-analytical-logic",
+      "pr": 11,
+      "expected_head": "139af3e7cb530c3d0b29ca358b21cd284ad21ce9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "stingray-flat-database",
+      "pr": 11,
+      "expected_head": "d26bf812d9323f0b39fc87b044ac077e460e47b4",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "okapi-hybrid-vm",
+      "pr": 11,
+      "expected_head": "9914998276f0488ed285006fca421c7de0d0a251",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "osiris-rex-tag-sampler",
+      "pr": 11,
+      "expected_head": "6e10e7103ab874096322f4c3edb384f49c214b29",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "jacquard-loom-compiler",
+      "pr": 11,
+      "expected_head": "7315999fe62c114fc4012f004e576acabfbc0dfc",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ocelot-pattern-matcher",
+      "pr": 11,
+      "expected_head": "0f2733f67034cce109e1dfc264a168c0de662f8a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "luscinia-nightingale-tts",
+      "pr": 11,
+      "expected_head": "390b4b74bf6c934f89ce2f4e007e4f677cf0cdaf",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "myelin-sheath-insulator",
+      "pr": 11,
+      "expected_head": "c0bdb9e32ee41e24b8f4e6fc89b95703d7ac0a7d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hyperion-high-throughput",
+      "pr": 11,
+      "expected_head": "586ed353b35315295b04cb7c1776287699d5aea8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "otaria-sea-lion-arbiter",
+      "pr": 11,
+      "expected_head": "e4a9fa846b947768e76b7a7ac9d85e0e7752c0bd",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hypothalamus-homeostasis",
+      "pr": 11,
+      "expected_head": "fa73b21129599e113eb0060ec5efe0a3dc2304be",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "prosthetic-sensory-feedback",
+      "pr": 11,
+      "expected_head": "3404b8f03a464b80a76e7072cfb4ab191ebb9ff0",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "neptune-tide-balancer",
+      "pr": 11,
+      "expected_head": "7ecac52d882b4a4420bf439d9568671f200d5fcc",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "klein-bottle-zero-leak",
+      "pr": 11,
+      "expected_head": "35208a2e31aa93052064ea9273b6f2fc4250e200",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "gorgon-static-analyzer",
+      "pr": 11,
+      "expected_head": "a6d8c82f7f22a94ad523a4358e0f9431dd8f412c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "phoenix-resurrection-ci",
+      "pr": 11,
+      "expected_head": "1e2c69779c3198260c186880de8161a22442393f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "strix-spectral-tracer",
+      "pr": 11,
+      "expected_head": "435174c78d4d26dd9542e1b1b94bd72d5cac9c78",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "gaia-global-state-root",
+      "pr": 11,
+      "expected_head": "1cc1301ff0374fc464fb770ba429c3524fef2561",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "homarus-lobster-claw-lock",
+      "pr": 11,
+      "expected_head": "66d23954df8900d5f4f18049932660fe430e57cb",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "m-theory-eleven-dimension",
+      "pr": 11,
+      "expected_head": "ce6a14cb5293fa560e541200cd4dbdbf85ab3489",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ibis-sacred-provenance",
+      "pr": 11,
+      "expected_head": "db275885429a942117dd070fbb322ef81cdfa346",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "memristor-crossbar-vmm",
+      "pr": 11,
+      "expected_head": "c58dfb7dadec14fc59a32d8c381895fc0b883a39",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "milvus-kite-hover-cache",
+      "pr": 11,
+      "expected_head": "6c34d147d1ec821880c175b96859354609ad68f5",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "harpy-drain-prevention",
+      "pr": 11,
+      "expected_head": "9b9b6243070d47f51268378367a6f7441c6f5f2e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "selene-nightly-benchmark",
+      "pr": 11,
+      "expected_head": "9d90b8b575fec774cbc586b0f1f659162642211a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "holographic-boundary-sync",
+      "pr": 11,
+      "expected_head": "2e23b534a275043fdb03671f839ace85115194aa",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "nanobot-swarm-patroller",
+      "pr": 11,
+      "expected_head": "5e58c3892ede6562a3430c9e9b995e5fbfeb8c05",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "gustatory-taste-sampler",
+      "pr": 11,
+      "expected_head": "5d366272fc48d929c80fa92d25daf58b8602b868",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "substantia-nigra-dopamine",
+      "pr": 11,
+      "expected_head": "df7d8c311bd8c157ffee496f6720e3f61cb1625d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "shannon-information-channel",
+      "pr": 11,
+      "expected_head": "dd709a1d4886bbc1e286960d2ccdc9b7d36a7387",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "goedel-incompleteness-check",
+      "pr": 11,
+      "expected_head": "29631923b7664df8c5287a3649e3f919f9f36638",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ophiuroidea-brittle-flex",
+      "pr": 11,
+      "expected_head": "5c137b07dc5d60ad9c62b46e265e4c402ed6ec71",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "honda-asimo-balance",
+      "pr": 11,
+      "expected_head": "0ca047a8b2a4027172c4e1af863e9a6d90485ef6",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "griffin-sky-custody",
+      "pr": 11,
+      "expected_head": "0bc137af2a54c89652cbaf8877fe5509035621f5",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "garuda-wings-teleport",
+      "pr": 11,
+      "expected_head": "c2e9cb8835057f7b06834800b1ce29ddda711a0f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "graphene-ballistic-bus",
+      "pr": 11,
+      "expected_head": "8e2dab5baf31af2c383b34aac3e9f76c9a0794c8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hippocampus-episodic-store",
+      "pr": 11,
+      "expected_head": "1933cc579c854f938374bed4e81b83e59cce2c98",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "replicant-nexus-evaluator",
+      "pr": 11,
+      "expected_head": "e624ecfb825c0ad1a7d3390944e39483d924b282",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "panthera-leopardus-mesh",
+      "pr": 11,
+      "expected_head": "9f123e83bcafc4a408ca98e88fba7187748bcca3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "locus-coeruleus-alert",
+      "pr": 11,
+      "expected_head": "c3a9c0c90f5b33c51f6dad55a64200f2fbd40938",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "penrose-tiling-consensus",
+      "pr": 11,
+      "expected_head": "52400a5f380cb6a8943990f08acc612f59efcc4c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "latimeria-ancient-validator",
+      "pr": 11,
+      "expected_head": "5bce844a6d432ea45ffd1266b9ac4218eb4f4dcc",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "spin-foam-validator-net",
+      "pr": 11,
+      "expected_head": "058fc6ace0361be037053d593287fb55c3a6f68b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "prunella-accentor-tuner",
+      "pr": 11,
+      "expected_head": "42f70853d363f029b672d340c4fd324c50a20f69",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "kerr-black-hole-rotator",
+      "pr": 11,
+      "expected_head": "993f1ef82a7caa2a07074b9a87adbaac67d8f8c9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "kuka-heavy-precision",
+      "pr": 11,
+      "expected_head": "fc2bdb88cc90c2876f9b04ae50bb39a3f8e30dd7",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "leopard-spot-indexer",
+      "pr": 11,
+      "expected_head": "0e5e2dbe4009846304ddc772312e997e411f491e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "schwann-regeneration-patch",
+      "pr": 11,
+      "expected_head": "2a23ac5e1f88d1db792227879b919b79823b42c9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "kepler-transit-pipeline",
+      "pr": 11,
+      "expected_head": "2410149b5f0d96e87c57e654347032636c03eab2",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "platypus-oddity-adapter",
+      "pr": 11,
+      "expected_head": "ead4f0021fdbd987018f1409fc49dc049c526da0",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hyena-scavenger-collector",
+      "pr": 11,
+      "expected_head": "91323dcb66f358d5f99bfc189158c904f2c02bfe",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "helios-bright-audit",
+      "pr": 11,
+      "expected_head": "2039b3f485b9ce4a6201d643d0eceadeb592e7d5",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "strange-quark-dense-pack",
+      "pr": 11,
+      "expected_head": "c330cf76db99cf460d06c0980fd23fa1ce0fa190",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "lorikeet-spectrum-analyzer",
+      "pr": 11,
+      "expected_head": "8d03407cb53e3692f2a78413aa440a7f9f0d7949",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "paguroidea-hermit-migrator",
+      "pr": 11,
+      "expected_head": "e76f650abdc8ed14f10eb7e682ae04dd99facad9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "planck-length-quantizer",
+      "pr": 11,
+      "expected_head": "a41e13f860c833ad547b795d8ec4cbb379a856b1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "moravec-paradox-resolver",
+      "pr": 11,
+      "expected_head": "b967956dbf4c3fced8d14a32b289e271e8ac66a8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "pica-smart-aggregator",
+      "pr": 11,
+      "expected_head": "476212e7c82f97c4b82e8ff39c4aefee393f09cb",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "james-webb-spectral-calib",
+      "pr": 11,
+      "expected_head": "8fa631b0ddcc3a4b580a91229c1823969ef499f8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "string-theory-vibration",
+      "pr": 11,
+      "expected_head": "5618742dbeda642e60b86c47ffe9a0069366663f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "mobius-infinite-loop-safe",
+      "pr": 11,
+      "expected_head": "42bcad794f4061e0f7b6eb1dd8ca3a87bc48549e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "narwhal-tusk-sequencer",
+      "pr": 11,
+      "expected_head": "6b7c798e4675552ec11a6f0b94151d6636c85ef2",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hermes-ultrafast-courier",
+      "pr": 11,
+      "expected_head": "cde12f0dd31df5fcc3461cdc4360823bfe25559c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "spoonbill-sifting-query",
+      "pr": 11,
+      "expected_head": "affaeb1cb6e2f647c2e75715bf82df2f2b0aa3b4",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "mitochondria-atp-battery",
+      "pr": 11,
+      "expected_head": "621a78fba00e15f79529c82364e026e4fb5189da",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "moray-eel-crevice-storage",
+      "pr": 11,
+      "expected_head": "24d165401bd9189454ff995723d9028a552b6616",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "sloth-verifiable-delay",
+      "pr": 11,
+      "expected_head": "4406877f94d709d3d14efe5ec03a70be2f7f511f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "spintronic-mram-register",
+      "pr": 11,
+      "expected_head": "a03c32a51e71b292eea041b13859ccc8c32db536",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "regulus-goldcrest-validator",
+      "pr": 11,
+      "expected_head": "52d577e8904c46f836aedf7b917c2ebcd254ecce",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "omega-point-teleology",
+      "pr": 11,
+      "expected_head": "a03415a20877974eb95427cd0cb81490d9b97bb7",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "porpoise-rapid-ping",
+      "pr": 11,
+      "expected_head": "7b71c13e7bcf90fcabf44b318d629da42e5dc0bd",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "jackal-graveyard-pruner",
+      "pr": 11,
+      "expected_head": "19d5b01f52c7e4c9e9754af667edb5a3a6a86316",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "somatosensory-touch-array",
+      "pr": 11,
+      "expected_head": "c474a68f68fefb8be31015d4bf92058190b31c8c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "parasympathetic-rest-sync",
+      "pr": 11,
+      "expected_head": "0cd9c542dc406beaa558ff1256f1dd0399dc464e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "quokka-friendly-rpc",
+      "pr": 11,
+      "expected_head": "62c1eb89f054543f0666e52fda5bd49d3d8b986e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "quetzalcoatl-plumed-chain",
+      "pr": 11,
+      "expected_head": "02b9dca362efac7bd6a9d6c386aa1d960bf56ec1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "serval-high-jump-relay",
+      "pr": 11,
+      "expected_head": "b3f33ab93b12276e105a860a3cd9bc5c6ce36d67",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "sitta-nuthatch-sorter",
+      "pr": 11,
+      "expected_head": "56f01c7be33209fc0dc0c65718c71c80c8926773",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "siren-honeypot-detector",
+      "pr": 11,
+      "expected_head": "73578e8bf51f8813fc1994c1a4a1c218d08c1b97",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "manta-ray-gliding-pipeline",
+      "pr": 11,
+      "expected_head": "ccb16be87017d779bb8556893af7c2f12c7cb7cb",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "stanley-autonomous-drive",
+      "pr": 11,
+      "expected_head": "11d3dc674c3e66384cf9a615f490ff160dc979b5",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hippos-amphibious-bridge",
+      "pr": 11,
+      "expected_head": "f1000f23c917cb14a8de3bbd45506693ec37d9c8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "psittacus-voice-nlp-bridge",
+      "pr": 11,
+      "expected_head": "80cb934739e59ffa31fe23d8dd1b1d2305949ad7",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "magnetoreception-north",
+      "pr": 11,
+      "expected_head": "d869f21f2dd9113b6ba258dbd7c8a9f4f715186b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "rosetta-philae-lander",
+      "pr": 11,
+      "expected_head": "4fcd16ace11c1a79687d2956903d1cd6210701da",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "solar-orbiter-perihelion",
+      "pr": 11,
+      "expected_head": "c684756a39f3fdebf8d26f64c9201bb397fbb7e2",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "riemann-zeta-randomness",
+      "pr": 11,
+      "expected_head": "cf376b44c1ab58aea06ee704ad183fc790125d54",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "synanceia-stonefish-trap",
+      "pr": 11,
+      "expected_head": "fad14571365d009074353e1650f7c95e68b4b814",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "neuralink-telepathy-bridge",
+      "pr": 11,
+      "expected_head": "1feae069a38f928e3d60655609cf769ad0e8404a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "pluto-dark-indexer",
+      "pr": 11,
+      "expected_head": "3e39947fa191ce8cd6389773192625a07a96a15c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "saccopharynx-gulper-buffer",
+      "pr": 11,
+      "expected_head": "63a07d8295efbbf275098053a1fc8d8400e4e96c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "pyramidal-neuron-layer",
+      "pr": 11,
+      "expected_head": "e8fabeca6636bcd8a6a691bbce6aaac259b8047a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "olfactory-bulb-hash-map",
+      "pr": 11,
+      "expected_head": "b4b04103c2d0dfbc6af3986da036ea43471092ef",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "schwarzschild-radius-jail",
+      "pr": 11,
+      "expected_head": "d19249ae8f5cb3dc1a4a0ed5d36b019a0ad2cc69",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "loki-chaos-engineering-bot",
+      "pr": 11,
+      "expected_head": "1db9bcdc9e5902c1fc38fc01d58bdcc9f0b75513",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "protein-folding-engine",
+      "pr": 11,
+      "expected_head": "3ab183eb5fa92183be488e044a9fd4f148c617f1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "lorentz-invariant-clock",
+      "pr": 11,
+      "expected_head": "7ebc6d5a1303fb8a6ec9bf8c0a6bea4c940c4922",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hawking-radiation-pruner",
+      "pr": 11,
+      "expected_head": "f5bdcce3457d3c45a449c8121270b5965096d2c6",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "purkinje-pattern-arbiter",
+      "pr": 11,
+      "expected_head": "1e83a15898f6c4588e77be1fbcc0de76a3288a16",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "sympathetic-hyper-burst",
+      "pr": 11,
+      "expected_head": "41bc5652d5446834a83a08c8632ac2955dc25627",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "infinite-dimension-manifold",
+      "pr": 11,
+      "expected_head": "64ecf90bfed8f408ea924898b88cae56dd63919b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "octo-synapse-mesh",
+      "pr": 11,
+      "expected_head": "590e22153098c29ae40d719238b0c9b7bc99ae65",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "sylvia-warbler-synthesizer",
+      "pr": 11,
+      "expected_head": "7ef9516f13b700828907340a6723dde5be5bf0d3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "taler-presentation-999",
+      "pr": 6,
+      "expected_head": "88bf1caa7a37b043f19291a4efd920281c8a3692",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "optogenetic-laser-trigger",
+      "pr": 11,
+      "expected_head": "f14d7b40a02a4e54e9f28d994979b091fd84d629",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ouroboros-cyclic-recovery",
+      "pr": 11,
+      "expected_head": "ab7f811b18bbae0982e3fb929f53233fee9a17a2",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "spitzer-infrared-tracer",
+      "pr": 11,
+      "expected_head": "96018aeb932eeec65861f33ff21bae581adb78cb",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-core-engine",
+      "pr": 11,
+      "expected_head": "e74878efa07d058a7eb5f4107458cb20ea48a1df",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "vulpes-entropy-beacon",
+      "pr": 11,
+      "expected_head": "5e73812e13649a38c4b6f206c2cf34c6d34c2e73",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "arctos-hibernation-storage",
+      "pr": 11,
+      "expected_head": "b3ca6aec717dbd500acc073c11c2d8642932d034",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "valpax-lupine-consensus",
+      "pr": 11,
+      "expected_head": "652ddc52174384ba80f15cd7ed78f22de7699298",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ceratodus-dual-runtime",
+      "pr": 11,
+      "expected_head": "0694bc9a1b0676e11f2ca733f086eec714d0bb3e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ursus-immutable-ledger",
+      "pr": 11,
+      "expected_head": "3857a1d30a5154b14373add65a95b961b713f671",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "canis-sentry-firewall",
+      "pr": 11,
+      "expected_head": "20a390213833e23dcde080dc3c9748673401b718",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "taurus-momentum-amm",
+      "pr": 11,
+      "expected_head": "d2b063eae1dfc1a037ba4e7904be57e345827817",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "equus-high-throughput-sequencer",
+      "pr": 11,
+      "expected_head": "f8444845ab67d27d5b0f0c949c8c161818222bb1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cervus-telemetry-beacon",
+      "pr": 11,
+      "expected_head": "564cfd5e79c40856a9ab865ef01e46785d46f633",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "badger-burrow-encryption",
+      "pr": 11,
+      "expected_head": "398623e972ee1edf3581f87d0c3d9c4dd6fca92f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "chinchilla-micro-rollup",
+      "pr": 11,
+      "expected_head": "b0fc24b77aa334c5e3050be30d2a5b98a776fa11",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "elephas-memory-hierarchy",
+      "pr": 11,
+      "expected_head": "d06d668fb121faa8d93a48d72fed7b7d228cabcb",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "camelus-low-bandwidth-sync",
+      "pr": 11,
+      "expected_head": "58977f3f9cd64538c991f2149ee6305af83c6d35",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "rhino-armored-smart-contract",
+      "pr": 11,
+      "expected_head": "dae77ce9256e419c21d2c0346c7cef523cf8b268",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bison-heavy-batcher",
+      "pr": 11,
+      "expected_head": "4724f1dab9349ee5ea54b1fb81e0abb6fbd0626f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "tapir-forage-crawler",
+      "pr": 12,
+      "expected_head": "748c16d9f5e370cbfe88d055b5c3940f7bb9f07a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "wombat-compact-state",
+      "pr": 11,
+      "expected_head": "e03805b8aebbd47a2e42aa08ee1b46e25b2fa772",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cheetah-pqc-signer",
+      "pr": 11,
+      "expected_head": "e5814ca1bc4a0a3a20fa07aad9961d47d3d9fd8e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "chimpanzee-social-consensus",
+      "pr": 12,
+      "expected_head": "a669c6a064c19b11d46d31bfb42bddb230b081a9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "aardvark-payload-sniffer",
+      "pr": 11,
+      "expected_head": "459525591c9372e5517b565bc9b43f6e62630c6e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "koala-eucalyptus-cache",
+      "pr": 11,
+      "expected_head": "778a413114c19bc75df0965f83c82ece4e54b7c4",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "armadillo-cryptic-vault",
+      "pr": 11,
+      "expected_head": "17a11aa002bc302e40c029af9179faca4c4818c0",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "wolverine-indestructible-store",
+      "pr": 11,
+      "expected_head": "8067cd30661e3a3161454e48a464e5b4e420de40",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "fennec-thermal-telemetry",
+      "pr": 11,
+      "expected_head": "3dda5af1697044a279507ff17ba3ed6d12a962f7",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "coyote-trickster-fuzzer",
+      "pr": 11,
+      "expected_head": "99721033d902abc11d1d8a02205b117f0e8c9e07",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "zorilla-repulsion-filter",
+      "pr": 12,
+      "expected_head": "d0774a917b1f3449942581de7adb5694c997a2c8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "chimera-polyglot-vm",
+      "pr": 11,
+      "expected_head": "8599851259d5992ff131cd4489eeb6f0929c3b36",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "caracal-sonic-listener",
+      "pr": 11,
+      "expected_head": "8fa275756a1345e734ff88f537307991fe5f0671",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "lemur-ring-signature",
+      "pr": 11,
+      "expected_head": "1a01ea6388d2fb12e461c20ad5ee0270e5891912",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "marmoset-light-client",
+      "pr": 11,
+      "expected_head": "04c039efa4677b66888d5048a0915dede757f4b9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "basilisk-lookahead-compiler",
+      "pr": 11,
+      "expected_head": "68791ce83b2934820ca5dec06d26c1d78dccb9aa",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "valkyrie-ejection-arbiter",
+      "pr": 11,
+      "expected_head": "3ba70b1e199e5aa6931f1480d716cdb01a80b32e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "minotaur-maze-router",
+      "pr": 11,
+      "expected_head": "4b85597b1579738158f150ead8bc06265e975464",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hydra-fault-regenerator",
+      "pr": 11,
+      "expected_head": "70678b7dced457f1eb3729d907b582fff564eb4a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "manticore-poison-detector",
+      "pr": 11,
+      "expected_head": "d13db010ad7c760c08717ffdd60fcd3004eb2b49",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "colossus-bare-metal-node",
+      "pr": 11,
+      "expected_head": "c95d10d5b0db0f0a539a1d49a3921da0e98096be",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "titan-scale-datastore",
+      "pr": 11,
+      "expected_head": "55b841309ab38f6692cace5a5961855479af3d30",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "wyvern-lightweight-l2",
+      "pr": 11,
+      "expected_head": "9386d89b2a6370ede6d2eaa94126619ff7ebcdbf",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cerberus-trio-authenticator",
+      "pr": 11,
+      "expected_head": "20e84bc144940fbdc3d5cd3e4198afa47e4d01c1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "anubis-tomb-sanitizer",
+      "pr": 11,
+      "expected_head": "b2bfa4e1a8bd9decec3267ebc5a0f5096d208141",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "behemoth-block-accumulator",
+      "pr": 11,
+      "expected_head": "14d8904e8fd282a1c0c37ef3047c2327b2162fc0",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "thor-hammer-stress-test",
+      "pr": 11,
+      "expected_head": "4d4a0853ca4e8468c7343ac44aa46c061bb60539",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cyclops-monocular-indexer",
+      "pr": 11,
+      "expected_head": "d42187fa7f3336ceba966515dd71ce00a0cf0ccf",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "jormungandr-circumference-net",
+      "pr": 11,
+      "expected_head": "a022476dd2b93dbda5897801427d1eb51ef9734b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ra-solar-entropy-source",
+      "pr": 11,
+      "expected_head": "98a05b5a026613e06f77ba6c953adef295ef3694",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ares-offensive-pentest",
+      "pr": 11,
+      "expected_head": "3c2a2833e9ee69ba032aff46bc989b77cafca459",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "zeus-lightning-channel",
+      "pr": 12,
+      "expected_head": "d84bb426cc5b3ffc2b9c8a02951fa414d77f841b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "atlas-weight-balancer",
+      "pr": 11,
+      "expected_head": "1ef5f457641a3e77040c8bb8667679005b637eda",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "majorana-zero-mode-vault",
+      "pr": 11,
+      "expected_head": "22ded16a33d80ddfb0669e2e450cc516b6d43f16",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "athena-wisdom-verifier",
+      "pr": 12,
+      "expected_head": "b6880bcba4322b24173912b32280b080821f6b92",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "chronos-temporal-prover",
+      "pr": 11,
+      "expected_head": "3408f669acf420751d51e0f3b46f971b9c21ee48",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "typhon-storm-injector",
+      "pr": 11,
+      "expected_head": "be6b643bdc0950e8e0b8500e5333540fac73c8ca",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "pandora-sandbox-jail",
+      "pr": 11,
+      "expected_head": "038e174a1ab80eeb72bf83c1d28de189d1d17092",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "uranus-cold-mirror",
+      "pr": 11,
+      "expected_head": "20331c77f35e94d0da48e4cd611933558161a458",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "vulcan-foundry-forge",
+      "pr": 11,
+      "expected_head": "b0041fb129ea3c6e41d4126976c01c08036e1aa5",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "yeti-high-alpine-validator",
+      "pr": 11,
+      "expected_head": "e14772404d4525161d5bd44b85712bec84aefe94",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "asura-multi-arm-executor",
+      "pr": 11,
+      "expected_head": "12446d796e6b0de2a07c1f1fb0c54be06b032d1c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ammit-soul-pruner",
+      "pr": 11,
+      "expected_head": "a0085e66241d8ae30a5309f3baa3f515d0b51b48",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bubo-nocturnal-auditor",
+      "pr": 11,
+      "expected_head": "98e686db2eae0167e26b015e91fc68dbe64551da",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ramphastos-toucan-codec",
+      "pr": 11,
+      "expected_head": "ae4d3107233752064fb430f7555189f429aba54f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "wendigo-resource-devourer",
+      "pr": 11,
+      "expected_head": "3168c8b580ca8536430e21bfa63b377d6488031f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "corvus-black-box-flight-recorder",
+      "pr": 11,
+      "expected_head": "6dd40891d0e3166fc66a40dd857625e3e1939a05",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "albatross-long-distance-relay",
+      "pr": 11,
+      "expected_head": "63982fbe60b84494b4bb18942180c7787ee29a5c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "falco-peregrine-flash-loan",
+      "pr": 11,
+      "expected_head": "6255bb59a1b5b213727c7b232a069f0c8738826b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "tyto-silent-hunter",
+      "pr": 12,
+      "expected_head": "827b7a74f8d002212d367a0840c243bc050d2c51",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "columba-encrypted-carrier",
+      "pr": 11,
+      "expected_head": "0d48db2ea01efb5a0d3a6ae9808487f1889db04f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "accipiter-strike-engine",
+      "pr": 11,
+      "expected_head": "6c9dba8331a953f08730b4b09baa663bd18ac380",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "pelecanus-pouch-aggregator",
+      "pr": 11,
+      "expected_head": "75ffa9b91353bd7704bac52955c58e32b01a86b5",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "condor-thermal-uplink",
+      "pr": 11,
+      "expected_head": "1b96f376d92e2e9ec7b8047a37607f929f8d011c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cacatua-loud-alerter",
+      "pr": 11,
+      "expected_head": "fa7de8a363204517f3927ee729b0377a405a56f1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "fringilla-finch-evaluator",
+      "pr": 11,
+      "expected_head": "b80434a972a27da0126c0c8d562b2c0fcfa7fc7f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cygnus-graceful-failover",
+      "pr": 11,
+      "expected_head": "2f6fadc9d7ba72fdf5acaacf9cd4d232fc9916d9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "picus-woodpecker-fuzzer",
+      "pr": 11,
+      "expected_head": "f013e28a528cd5e073ab91cb5f09ba30683ddf6b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "egretta-white-ledger",
+      "pr": 11,
+      "expected_head": "5768808fb5a8ddba2b7d47d37c9fba35e47bc2ee",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "heron-still-observer",
+      "pr": 11,
+      "expected_head": "e6009445c50a1859599687fc7eb5a92bdf250b5b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hirundo-swallow-pipeline",
+      "pr": 11,
+      "expected_head": "a6f26a9e5e090c6aa5d2c5ba5bee9ba2804cb99f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "spheniscus-polar-vault",
+      "pr": 11,
+      "expected_head": "589770bbe56c6d4e5f05a5f0a854eedcd52ac54f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "colibri-nano-wallet",
+      "pr": 11,
+      "expected_head": "455cf9df6ab98df03d4e40dd799a4ea5971db5cf",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "certhia-creeper-traverser",
+      "pr": 11,
+      "expected_head": "c0b49cb8877c8db341b2e75e6d54dcd5a9eeb419",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cinclus-dipper-submerged",
+      "pr": 11,
+      "expected_head": "0281caa72c5fc339cc974f60e82c65da5a8b9b62",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "carcharodon-mev-hunter",
+      "pr": 11,
+      "expected_head": "408e0bbe6f119020fd553bbfeb8a5116563d430a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "architeuthis-colossal-query",
+      "pr": 11,
+      "expected_head": "05c2e871039e1c0bc383c2858d5b4c1f478cd249",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "turdus-melodious-notifier",
+      "pr": 11,
+      "expected_head": "2040223c8ee523db7e3ee6551d2f8793adb86b0d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bittern-reeds-cloaker",
+      "pr": 11,
+      "expected_head": "e03103bf2d8779e12fb2489a4a3a8ebc38042c73",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "crane-balanced-leverage",
+      "pr": 11,
+      "expected_head": "bca2cbe3c386edba7c16f13951dcaf3069bdb950",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "syngnathus-seahorse-custody",
+      "pr": 11,
+      "expected_head": "96d09a1be7d024b5e293d213d7116c17dc71a033",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "coelacanth-fossil-verifier",
+      "pr": 11,
+      "expected_head": "da10771e38afbce914ea570aafdc3ca4b49ffe9a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "beluga-harmonic-p2p",
+      "pr": 11,
+      "expected_head": "24dbbde2d11bd130e87742118052dc5644336bf7",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "dugong-peaceful-consensus",
+      "pr": 11,
+      "expected_head": "7e1c56d1bf713cbdf7371a7a8d26d649893d2fda",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "barracuda-razor-router",
+      "pr": 11,
+      "expected_head": "87d445d0e97941b22ba4a381bdc73292df947157",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "tetra-neon-telemetry",
+      "pr": 11,
+      "expected_head": "c60833cbe463371f1333b54cc01b83bb08e51690",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "jellyfish-biolum-broadcast",
+      "pr": 11,
+      "expected_head": "fb863497594b73ce9e947a648ba9083db3b89e14",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "delphinus-sonar-discovery",
+      "pr": 11,
+      "expected_head": "e8d66563d9b8bb5951be9d160a2e1bcbd245db79",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "walrus-thick-slab-cache",
+      "pr": 11,
+      "expected_head": "229663903a587c4e025bada2204aa57d697e56e6",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "mola-mola-sun-collector",
+      "pr": 11,
+      "expected_head": "df163c6773b6d062f26becb4c3a8987559b0f0fb",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "asteroidea-star-regenerator",
+      "pr": 11,
+      "expected_head": "7080d23e987a91c1197f01edc8549f5de7abb539",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "clupea-schooling-nodes",
+      "pr": 11,
+      "expected_head": "ce9dd0a410e74082dca252e0926225d732bd7f81",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "engraulis-swarm-sync",
+      "pr": 11,
+      "expected_head": "34a90d08af32699afeddc6568566702a98f9b587",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "xiphias-swordfish-slicer",
+      "pr": 11,
+      "expected_head": "75a2a3165b45d801a3586bb3da26174e4e270d85",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "crinoidea-feather-parser",
+      "pr": 11,
+      "expected_head": "40541c579451c416d9170d954d5f86e26a5a6323",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "singularity-core-runtime",
+      "pr": 11,
+      "expected_head": "bff805e062d1cac5fdf881d116f31f11629d58e4",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "holothuroidea-cucumber-filter",
+      "pr": 11,
+      "expected_head": "30793e507e6bbf0c685871945fccb935b6a329d0",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "echinoidea-urchin-shield",
+      "pr": 11,
+      "expected_head": "7d0739fd8fdfed7a80608f8bee5fbe562ee31010",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "actiniaria-anemone-catcher",
+      "pr": 12,
+      "expected_head": "3e125f70d71350c4b8d44c69f885b389b0360401",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "tridacna-giant-clam-vault",
+      "pr": 11,
+      "expected_head": "5a85ca7bdb1b67d3260a4394e0e156bf962bcec9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "haliotis-abalone-nacre",
+      "pr": 11,
+      "expected_head": "3f239797a7c7d2ff86d4cd2d645487a8c922c5bb",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bathynomus-isopod-hardened",
+      "pr": 11,
+      "expected_head": "c1ccb71e31c9a76979804303863e938dc614d03f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "chauliodus-viperfish-fast",
+      "pr": 11,
+      "expected_head": "fb6b8e151bd103365412a1b9ea6d6d254412dd02",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "vampyroteuthis-abyssal-zk",
+      "pr": 11,
+      "expected_head": "164725064db6f3373a96c3bd767ff8cb5462ae3f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "eurypharynx-pelican-ingest",
+      "pr": 11,
+      "expected_head": "a8a6dff8f0b6fba68d5484b4e219fae7a3ab79e7",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bathylychnops-four-eye-audit",
+      "pr": 11,
+      "expected_head": "095fbafd4858c69aa6c293bfd82e2f277153aa02",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "conway-automaton-core",
+      "pr": 11,
+      "expected_head": "246f211cab21872de1e9d4c18ed93bc6c4833a0f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "talos-bronze-sentinel",
+      "pr": 11,
+      "expected_head": "29f1ed3b7382499675f84840d850fd52495cf72c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "golem-clay-assembler",
+      "pr": 11,
+      "expected_head": "a708ad353390cf4b59acbc0e27ebb2d6aa7ec35d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "chimaera-ghost-shark-relay",
+      "pr": 11,
+      "expected_head": "eddc2f90b9607ec137e7a1f0c7dfd15b3c8043c9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "turing-enigma-cracker",
+      "pr": 11,
+      "expected_head": "f861dc5001691385e3240f400fb32c27836714c0",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "von-neumann-self-replicator",
+      "pr": 11,
+      "expected_head": "9ef92d566c7ab1fb746c5d7053cc49384771b418",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "automata-prime-scheduler",
+      "pr": 11,
+      "expected_head": "d2d10aa31545ba3dc691fbaa309a74ea4138a742",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cyberdyne-containment-kernel",
+      "pr": 11,
+      "expected_head": "7dd343df77b02f75cf3d2d5dc7eb9017fece331f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "babbage-difference-calc",
+      "pr": 11,
+      "expected_head": "3a4a9c59d49c9e1e636b3e845eb9eed5477d5ef1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "vaucanson-duck-automaton",
+      "pr": 11,
+      "expected_head": "041d41fee790d39cfe6f82560d03e2a44ad79aa5",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "asimov-three-laws-guard",
+      "pr": 11,
+      "expected_head": "6d3bd7bf3c224a46c04a8c0c5d1d41d085eb8b68",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "da-vinci-mechanical-knight",
+      "pr": 11,
+      "expected_head": "a1c6ff0c020a58b07189c489fa4c7c6f81b0da4a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "minsky-frame-memory",
+      "pr": 11,
+      "expected_head": "27b7c52219898be6b31d069aa99a1bbc065349dd",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "capek-universal-worker",
+      "pr": 11,
+      "expected_head": "bd86206fd0c958401ba992a9e14f7732e770884d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "weiner-cybernetic-feedback",
+      "pr": 11,
+      "expected_head": "bbe6e4e11d93c4bc2ac39d1716e0b91e59adfc72",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "festo-bionic-pneumatic",
+      "pr": 11,
+      "expected_head": "ccfde4cc1c7a01e0984e89ddb01a90ad0c602193",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "yaskawa-motion-daemon",
+      "pr": 11,
+      "expected_head": "04b510d4f4eb213bcf7887d46c76d3d201fb4fec",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "curiosity-chemcam-parser",
+      "pr": 11,
+      "expected_head": "0767c0e5d6ca83f54a8a4983717bbb317bc59501",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "abb-industrial-bus",
+      "pr": 11,
+      "expected_head": "424039392ea29c2ec40ea2e23039015fa75b7aec",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "boston-quadruped-teleop",
+      "pr": 11,
+      "expected_head": "e105a7951cfd9b16e9b759c4f7b6346601c77530",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "waymo-lidar-fusion",
+      "pr": 11,
+      "expected_head": "71d2ab7baa231e518c127cfb235e189099bbe787",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "fanuc-arm-controller",
+      "pr": 11,
+      "expected_head": "6bbb0c53e342a214205fae01a3f9eaf9a85c42c0",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ur-universal-cobot",
+      "pr": 11,
+      "expected_head": "beb23623b380c5edb9912ed53f3f4940ce04c79f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "perseverance-sample-cacher",
+      "pr": 11,
+      "expected_head": "b5788e1ef89d3482b62f4c96741600e295a7f6f3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hubble-cosmic-reflector",
+      "pr": 12,
+      "expected_head": "4a36b7e95e3a72a5e919825ba2ee4393719b7bbd",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cassini-huygens-descent",
+      "pr": 11,
+      "expected_head": "d2d0b1eeb27d346133e339142c9bef81e411da38",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hayabusa-asteroid-dock",
+      "pr": 11,
+      "expected_head": "259a61720dc646c7756b574c4e4f780caf14e5a5",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "swift-transient-catcher",
+      "pr": 11,
+      "expected_head": "71e6768c3a43df9ea6142f0a05d28990e695198e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "fermi-gamma-burst-filter",
+      "pr": 11,
+      "expected_head": "4ed0168225a520fb544b192ef1ac8190436a0d10",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "chandra-xray-detector",
+      "pr": 11,
+      "expected_head": "d5f9f45fac7e81687f565108458e11bf0c32bd5b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "pioneer-plaque-handshake",
+      "pr": 11,
+      "expected_head": "67fffa0a4718f426aa277416086628a76f674b3e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "dawn-ion-propulsion",
+      "pr": 11,
+      "expected_head": "20d303a6a70808dd0caadc45cbdc42494df593d2",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "parker-solar-probe-shield",
+      "pr": 11,
+      "expected_head": "94301db87b8ad4b5836e6472508ffab803818ace",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "dragonfly-titan-rotor",
+      "pr": 11,
+      "expected_head": "352857c926c746b5c1d2cd249363d22e2c3e1676",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "europa-clipper-ice-radar",
+      "pr": 11,
+      "expected_head": "ed4e48d24f95ae567700ef7b6924f916e57ec38b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bepicolombo-mercury-ion",
+      "pr": 11,
+      "expected_head": "57ca7e488b482ca159a2c82fd10a4105a93020d1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "artemis-orion-telemetry",
+      "pr": 12,
+      "expected_head": "b9385b99cc4a8672d2524988750930155d2d1cc8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "davinci-noble-gas-sniff",
+      "pr": 11,
+      "expected_head": "651a9ec4af8adbde08b62489a8a5acd261d7d0cb",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "veritas-venus-mapper",
+      "pr": 11,
+      "expected_head": "25bc649363b68ab1e48c91b29b3c9f45f430494b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "exoskeleton-torque-balancer",
+      "pr": 11,
+      "expected_head": "f91a360ccd39d2d07c039fbbe407e795e05be4d9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "synapse-mesh-crossbar",
+      "pr": 11,
+      "expected_head": "4cd941728e47fe1f0a43439ca518c353de6c52ff",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "myoelectric-signal-decoder",
+      "pr": 11,
+      "expected_head": "f7394bd00b9de1d84f562ad57c98097dd9897e71",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cortex-hyper-plane-routing",
+      "pr": 11,
+      "expected_head": "ac124f77097e2159f95a0f0cf3841a64e0762c57",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "dendrite-branching-filter",
+      "pr": 11,
+      "expected_head": "0ef548ffd83c31ae467ef4f057cdb035fd1b5591",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "glial-cell-support-daemon",
+      "pr": 11,
+      "expected_head": "ab89e33131a94da192cf365f1ee3ea6a760f928e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "vagus-nerve-pacemaker",
+      "pr": 11,
+      "expected_head": "3e72c5c4863b409eb6ce96d76f5985001c4a579a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "primordial-baryon-genesis",
+      "pr": 11,
+      "expected_head": "91f210062deb2738ef35febb8edf03e3fbdd9519",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "axon-fast-action-potential",
+      "pr": 11,
+      "expected_head": "6cd83c678fa0a2ea06bb93c57d29a6800fec64c4",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "nociceptive-pain-telemetry",
+      "pr": 11,
+      "expected_head": "f8db02c4239daf3295cc81833f0602714bea5f21",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "thermoreceptor-thermal-gov",
+      "pr": 11,
+      "expected_head": "e87fd1a25be0ff85e596fb41cdaad9cebcd53d81",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "chemoreceptor-chemical-ph",
+      "pr": 11,
+      "expected_head": "215be93d6623c18609ecef63f14ddfb0cbe027ea",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "crispr-cas12-dna-storage",
+      "pr": 11,
+      "expected_head": "b182e49f589982c39bbc395762b088d02aba7140",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "synthetic-ribosome-trans",
+      "pr": 11,
+      "expected_head": "90e039fbea621f5be865fb76cbf123540534a227",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "baroreceptor-pressure-mon",
+      "pr": 11,
+      "expected_head": "67f100aac33f45f32c24d6780e2abfffff00c60a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "chloroplast-solar-energy",
+      "pr": 11,
+      "expected_head": "ec1f358974051ef62a3841a1d8964107c3cc4154",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "tesseract-4d-indexer",
+      "pr": 11,
+      "expected_head": "8e0f4a8d9f49c3985fa7aed895ddc9a7fa1d8d03",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "carbon-nanotube-fet-core",
+      "pr": 11,
+      "expected_head": "79f5cc277027bbe04a35d04fa3c10dc29aa54135",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "telomere-state-expiry",
+      "pr": 11,
+      "expected_head": "b9ee4f6589d0cedaf6547c7c16dd904723ac89b2",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "dna-origami-assembler",
+      "pr": 11,
+      "expected_head": "9855d1887c5b33f6024ac86013dc9ec51aed8d3c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "dirac-delta-pulse-settle",
+      "pr": 11,
+      "expected_head": "ef24d1e230a10390da085c62dc463b83d06bb9af",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "synthetic-prion-propagate",
+      "pr": 11,
+      "expected_head": "e6e9971cda932c4386f4431c0cb88c4cb15c21a3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "calabi-yau-manifold-crypto",
+      "pr": 11,
+      "expected_head": "f843c8233a4a26e86bde80e22e41170bfc556215",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "striatum-reward-reinforce",
+      "pr": 11,
+      "expected_head": "c71f2dd950635351f2abf97cbf2e34c1ecf8d37e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "banach-tarski-multiplier",
+      "pr": 11,
+      "expected_head": "1c7cffe8c192650cf6e84df5c85dacb0687ba327",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "einstein-rosen-wormhole",
+      "pr": 11,
+      "expected_head": "5dcc9484a9fe34243394de2bef175cc3769e47a5",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "von-neumann-entropy-meter",
+      "pr": 11,
+      "expected_head": "a6a5582e4f5f03172d82de412880c1c0c198a2ff",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "feynman-path-integral-router",
+      "pr": 11,
+      "expected_head": "e283bb1e9003ffeb25d71b69923d36e847533239",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "causal-dynamical-triangulate",
+      "pr": 11,
+      "expected_head": "16dc51d6acbc13b2be3d2e84de00a31dcb104e6b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "turing-halting-oracle",
+      "pr": 11,
+      "expected_head": "f30321d54158d60bc9f9a77905b19e725a24b802",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "chandrasekhar-limit-guard",
+      "pr": 11,
+      "expected_head": "f3b708c69ce8b12a592cf6ba29e6471278d9c5ef",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "dark-matter-silent-archive",
+      "pr": 11,
+      "expected_head": "560fbd72f2f0fb06cdec918021f4cafc9177bfc5",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "dark-energy-inflation-gas",
+      "pr": 11,
+      "expected_head": "bcc81643409d6605b67e949a44d6710dee7e08bc",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "boson-condensation-state",
+      "pr": 11,
+      "expected_head": "5d609b3b8bed8d83d3c92625ed2f98a684460969",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cosmic-microwave-entropy",
+      "pr": 11,
+      "expected_head": "79d03957ac173efc4ad6c9c50101f1f70685b2ac",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "fermion-exclusion-lock",
+      "pr": 11,
+      "expected_head": "a7309dc50265dfe036a1741e08de6e1892904604",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "topological-qubit-kernel",
+      "pr": 11,
+      "expected_head": "1ad60caa5951fea97d179ed92b3c6a807d26266b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bohmian-mechanics-tracker",
+      "pr": 11,
+      "expected_head": "2c08559fcf251230867b6fc7c5439871072ad01c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "copenhagen-collapse-engine",
+      "pr": 11,
+      "expected_head": "18292ffc0b4cff906f2b0b36b58989e7777579d9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bell-inequality-verifier",
+      "pr": 11,
+      "expected_head": "9f01da12aa40ec8d3dee584bd96eebb9effc7412",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "many-worlds-branching-fork",
+      "pr": 11,
+      "expected_head": "1a8330f5b3229b693e508265f73dbdfea6af3bf4",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "wheeler-delayed-choice-box",
+      "pr": 11,
+      "expected_head": "24e338e038ec61bbdf7d9309d06a89767f6081ce",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "casimir-vacuum-energy-fee",
+      "pr": 11,
+      "expected_head": "128cfd89be29c3e25b2c7f20306bdf68afaaffa3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "circus-harrier-prober",
+      "pr": 11,
+      "expected_head": "5cad24023f954e69017466d6cf2bd48cfa604e7c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "multiverse-nexus-router",
+      "pr": 11,
+      "expected_head": "c84a3f05bc9721b91fe53340c107fd0635d25df8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "tachyonic-anti-latency",
+      "pr": 11,
+      "expected_head": "a12597547148f14df01c8ad6886e1ca20009c8c2",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "qmoosa-omniverse-supreme",
+      "pr": 11,
+      "expected_head": "6645203a9ecc3bf96a7e67c545c5a35d7232e0a4",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "tachyon-chronos-sequencer",
+      "pr": 11,
+      "expected_head": "9b6eab564c755d3b1312a10519ad094876b146b3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cerebellum-fine-tuner",
+      "pr": 11,
+      "expected_head": "fd24bee7d42155cf37165074a668b1aff6d9c820",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "neutrino-oscillation-mesh",
+      "pr": 11,
+      "expected_head": "1da8b5774ddd3ee79c397bc65af68d028350cca4",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "trogon-chroma-indexer",
+      "pr": 11,
+      "expected_head": "3371e322a1bbf460a23f4186112db9d801e91909",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "upupa-crested-authenticator",
+      "pr": 11,
+      "expected_head": "4f7f6ee3838afe3b40627599fa4c4e79bb733451",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "thalamus-relay-multiplexer",
+      "pr": 11,
+      "expected_head": "5f8655753d5edd8d099d2be5e94090a5455b35d9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "actorx-gate",
+      "pr": 6,
+      "expected_head": "41a8124f0f00fc6f296461462435b9a094495428",
+      "scope": "REGISTRY_MODEL",
+      "release_hold": true
+    },
+    {
+      "repo": "actorx",
+      "pr": 5,
+      "expected_head": "e0c854dd2135b40a2c62a2b296b0efe58ed4959a",
+      "scope": "REGISTRY_MODEL",
+      "release_hold": true
+    },
+    {
+      "repo": "actorx-kit",
+      "pr": 6,
+      "expected_head": "c43a0be9abaaaaaff20645f86d85e3b543a36875",
+      "scope": "REGISTRY_MODEL",
+      "release_hold": true
+    },
+    {
+      "repo": "albania-sovereign-ai",
+      "pr": 11,
+      "expected_head": "b069ef4e58697635d8a5f2e1807d76e48ac3d886",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "afghanistan-sovereign-ai",
+      "pr": 11,
+      "expected_head": "91f0aa5e3cb5b45f47af34b89505af20f6ac8b1c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "actorx-lens",
+      "pr": 6,
+      "expected_head": "1e4255ad9a11ca4cf214036f4c0433bb07c70e95",
+      "scope": "REGISTRY_MODEL",
+      "release_hold": true
+    },
+    {
+      "repo": "actorx-run",
+      "pr": 6,
+      "expected_head": "ff694d67abe3f9d63329e7e277fc8138c5cd1d7c",
+      "scope": "REGISTRY_MODEL",
+      "release_hold": true
+    },
+    {
+      "repo": "algoflow-x402",
+      "pr": 7,
+      "expected_head": "f3ec0fd070ac7b1d1beb302b7fd2de607a617c1b",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "alphasip-ai",
+      "pr": 7,
+      "expected_head": "fe530ce8ad5121709b31c3b06d197975e8a90624",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "algeria-sovereign-ai",
+      "pr": 11,
+      "expected_head": "6c2382d8264d933c07de67dc50309f65c835ecfb",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "andorra-sovereign-ai",
+      "pr": 11,
+      "expected_head": "775ccd72bf855def27016b32769333cca82a2813",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "antigua-barbuda-sovereign-ai",
+      "pr": 11,
+      "expected_head": "cc6bb4e58948b9ac1198a09dd5b2377f6d8aba62",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "angola-sovereign-ai",
+      "pr": 11,
+      "expected_head": "d51f67d2d82fea8a7f1dd6c2308b7ab54175ddeb",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "argentina-sovereign-ai",
+      "pr": 11,
+      "expected_head": "34f9c8c3675a79442d7df0cf52753ccb58aa2e98",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "armenia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "80278e54ebcf2a36db760e50251e2234a9db5f5e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "australia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "1fc6ad172375f6f2c2d82295a10e7becc5473906",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "azerbaijan-sovereign-ai",
+      "pr": 11,
+      "expected_head": "00a13ff5c66322df5bc05e6c0486e0b216b0a363",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "austria-sovereign-ai",
+      "pr": 11,
+      "expected_head": "d04c369dec4226d441e5ea83e3f0667280ed4648",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bangladesh-sovereign-ai",
+      "pr": 11,
+      "expected_head": "5bcdf7cae14555d958c873dd788bfe0f49c25331",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "assetforge-ai",
+      "pr": 6,
+      "expected_head": "2e856633059d078294f3959d4cde5478f3fe9859",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "bahamas-sovereign-ai",
+      "pr": 11,
+      "expected_head": "1f1e13866f49f6d04a7cf7369e080c208daffafa",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "barbados-sovereign-ai",
+      "pr": 11,
+      "expected_head": "acc4f462ab8e1434e7cecb8650a791aa495568e0",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "belgium-sovereign-ai",
+      "pr": 11,
+      "expected_head": "b430ffe72887d8f4726a1b7cb8c59cb9e453a56e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "belarus-sovereign-ai",
+      "pr": 11,
+      "expected_head": "6c001f220d5ad756ddf3dd8f7d7eb15cbd5fc3bf",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bahrain-sovereign-ai",
+      "pr": 11,
+      "expected_head": "20517992f68212544f9e03cd735b42e090c8b35e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "belize-sovereign-ai",
+      "pr": 11,
+      "expected_head": "955d2a4bb6ee8448c925e540ef7e160ceb6f83c5",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bhutan-sovereign-ai",
+      "pr": 11,
+      "expected_head": "a4fe4a978d54a7bb0de736c3080cb01fe31bf96f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "benin-sovereign-ai",
+      "pr": 11,
+      "expected_head": "9afe8827ea4c61af7ee22546ec3dc809ea4d406c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bolivia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "c91a6545e17d45512705fb532d881aaf4bf632f8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "burundi-sovereign-ai",
+      "pr": 11,
+      "expected_head": "000668ba304527000244c9480a849cac106be9df",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bosnia-herzegovina-sovereign-ai",
+      "pr": 11,
+      "expected_head": "a0da7a0c245ad4d114a83c9f7f0c09e9b537027f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bulgaria-sovereign-ai",
+      "pr": 11,
+      "expected_head": "b6eeb03e9eaa42e7412709ef82e005938d71be2c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "brunei-sovereign-ai",
+      "pr": 11,
+      "expected_head": "e57aac66a06125479c68c128812388da95ba501f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "botswana-sovereign-ai",
+      "pr": 12,
+      "expected_head": "30f1de99f070e445a1c6237715c94e5f71d04c46",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "brazil-sovereign-ai",
+      "pr": 11,
+      "expected_head": "450be4e11039d08602a265876d5438e2b18eff71",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "burkina-faso-sovereign-ai",
+      "pr": 11,
+      "expected_head": "6a8dbbce61e67c7ae0a5a2385f796a38dae15850",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cambodia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "647bc3ec1731cbceb14abb7e7b261871803b7083",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cabo-verde-sovereign-ai",
+      "pr": 11,
+      "expected_head": "4b49b8928750f05f155d56fd6549112c2f826587",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "central-african-rep-sovereign-ai",
+      "pr": 11,
+      "expected_head": "345c6daea12bb1a8b76c3a32b0e339a7a1191a3e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "china-sovereign-ai",
+      "pr": 11,
+      "expected_head": "cd1347a1a5db35060c43a8bbc694714ae1b31198",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "chad-sovereign-ai",
+      "pr": 11,
+      "expected_head": "506360a978df3c6795da2ca0eca90362c2e14ed5",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cameroon-sovereign-ai",
+      "pr": 11,
+      "expected_head": "cc76b614b4377cd65df415e552b78db14925eb50",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "chile-sovereign-ai",
+      "pr": 11,
+      "expected_head": "ad5184fac6c95b7a2cc468cf230439378f4e17b6",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "colombia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "c5d5ad6558e266414d6160188ae6a8ed28ef953b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "cote-divoire-sovereign-ai",
+      "pr": 11,
+      "expected_head": "030868b7a779446c1b45a5476f567bc79ccb0348",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "comoros-sovereign-ai",
+      "pr": 11,
+      "expected_head": "89c492e22302f9bf133b5ebc1df8b63ea9ff57c1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "congo-republic-sovereign-ai",
+      "pr": 11,
+      "expected_head": "e2c38e97124a83c19d5a4fbe6697ff15daf82d4b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "congo-drc-sovereign-ai",
+      "pr": 11,
+      "expected_head": "fc01ea8aa0cca86948ca53dc1755899b5e0d31aa",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "costa-rica-sovereign-ai",
+      "pr": 11,
+      "expected_head": "10171c13f09e42665c469ddb53b9d52c70211b4a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "canada-sovereign-ai",
+      "pr": 11,
+      "expected_head": "dd0f46a93ac06f8d886329d5a7adbc2a6f518bc0",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "croatia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "8f157f4093083037c874092ba5c05d0cdbcebc97",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "crypto-token-bridge-kit",
+      "pr": 7,
+      "expected_head": "bb9bf32ac80aa97cb10452cfa5f4ae91f7eea9cc",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "crypto-token-bridge-run",
+      "pr": 7,
+      "expected_head": "448d6645cd4d46628dfa9061f702a6a51bac7686",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "cuba-sovereign-ai",
+      "pr": 11,
+      "expected_head": "0dd2e38f1a69178ad59a2440fd800d9558d19817",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "crypto-token-bridge-lens",
+      "pr": 7,
+      "expected_head": "ba3f6c7ff1899384a3d9f026c4e8aac06af0d46b",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "cyprus-sovereign-ai",
+      "pr": 11,
+      "expected_head": "af8267370ab148834b5fdc5672492f4a2eb5e4d8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "crypto-token-bridge-gate",
+      "pr": 10,
+      "expected_head": "68f72442ccf0884a600f2b0aa17395e4640cdd2d",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "czech-republic-sovereign-ai",
+      "pr": 11,
+      "expected_head": "d0638ec46f41e063473a3aebafe7fcff289557a3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "denmark-sovereign-ai",
+      "pr": 11,
+      "expected_head": "efbf0e279a2a1d5c227c86a18fe19a51aebab652",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "djibouti-sovereign-ai",
+      "pr": 11,
+      "expected_head": "3e8b615ad1d2f9864c6364eca9ab30ffec905ee2",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "dominica-sovereign-ai",
+      "pr": 11,
+      "expected_head": "940fa16e780f1d9d2e3a40e76b332a8e11676c5e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ecuador-sovereign-ai",
+      "pr": 11,
+      "expected_head": "fb3f207d5858dbfab10dd438037de698114a5843",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "dominican-republic-sovereign-ai",
+      "pr": 11,
+      "expected_head": "4059acbd0efd54c590eee14dcf2efe98ef9fcdd7",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "equatorial-guinea-sovereign-ai",
+      "pr": 11,
+      "expected_head": "2f9a1c70cf400340949b7c78be51a1d86766813b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "el-salvador-sovereign-ai",
+      "pr": 11,
+      "expected_head": "9f85e77ec0dc95e56129f1591ad1b18667329c34",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "egypt-sovereign-ai",
+      "pr": 11,
+      "expected_head": "e22d08b8ed6b53cb24c59b4327c4a656f296f215",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "eritrea-sovereign-ai",
+      "pr": 11,
+      "expected_head": "3a205a30b70694c51ec1c43974a5d37ec1368f51",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "estonia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "b83e37fadf851b84c3924d3c97b0751fbd68b86d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ethiopia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "8ddcf5ee4ff0a1d0ceb2b3571ec0b40e03551c5f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "eswatini-sovereign-ai",
+      "pr": 11,
+      "expected_head": "753cbb068f73706021876f7bfa08b1056c6eb5a7",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ethmumbai-governance-timelock-ai",
+      "pr": 6,
+      "expected_head": "6f7fad9f983afcf440515216bf10b80621aaef58",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "finland-sovereign-ai",
+      "pr": 11,
+      "expected_head": "8aa5ce4d24977a28ce13844ed24c0b3f6fd6db34",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "fiji-sovereign-ai",
+      "pr": 11,
+      "expected_head": "56256252443611f08a29d6b6da4d0942e1d09b21",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "france-sovereign-ai",
+      "pr": 11,
+      "expected_head": "813318fd2046a4927370f14b12f11924366f86a9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "gabon-sovereign-ai",
+      "pr": 11,
+      "expected_head": "c72bd507508d5e5b22dcd5bcc87c6ef984d35c67",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ghana-sovereign-ai",
+      "pr": 11,
+      "expected_head": "0d8def2995fa9fdb121c11725fdd81d849449cfe",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "gambia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "b67a56d76682bcfbfed065098ac1b1521c403b01",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "greece-sovereign-ai",
+      "pr": 11,
+      "expected_head": "846a6e7cbf652e98c821be6bff054ef551e286ac",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "georgia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "50ffae29345539cc1123c9372aac243dc9875ddf",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "grenada-sovereign-ai",
+      "pr": 11,
+      "expected_head": "9e10b9dc0d261246527a24848b5d711e71c0522e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "germany-sovereign-ai",
+      "pr": 11,
+      "expected_head": "51e2eb1d281765c1aafea830ac7dbf71b192767e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "guinea-bissau-sovereign-ai",
+      "pr": 11,
+      "expected_head": "f41c0ad32502d74c5c99cc047e7c0be96c8684f8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "guatemala-sovereign-ai",
+      "pr": 11,
+      "expected_head": "6490dd865956e26ba4372cab45340856fa9ed8f4",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "guinea-sovereign-ai",
+      "pr": 11,
+      "expected_head": "03773751325b7a6b249b293fef50f1247fa53672",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "haiti-sovereign-ai",
+      "pr": 11,
+      "expected_head": "f5107ee40132cfc8910fc123efcd2e68256ea98e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hungary-sovereign-ai",
+      "pr": 11,
+      "expected_head": "4badc30fa5b464eba64a073286499ad2cecaf2ec",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "iceland-sovereign-ai",
+      "pr": 11,
+      "expected_head": "753b737e8eb3f9e168f284d7a3e51cffd4b057b7",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "india-sovereign-ai",
+      "pr": 10,
+      "expected_head": "385e06b8fe4696269b719dd3de5e9e605f40a460",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "guyana-sovereign-ai",
+      "pr": 11,
+      "expected_head": "57fb60ab5a96ff2a9e7c0b2fcaa5d386cb10c30b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "honduras-sovereign-ai",
+      "pr": 11,
+      "expected_head": "5f593d8436ab086d0ff5038199a091d098d66690",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "indonesia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "006b655894384c8af84d69d3c4f3a780581f38fa",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "iraq-sovereign-ai",
+      "pr": 11,
+      "expected_head": "55616715286ed84a90430b1d59fb6c7f45f88afc",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ireland-sovereign-ai",
+      "pr": 11,
+      "expected_head": "61f4237546554024dddfc0fefa740b3be4acc87d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "iran-sovereign-ai",
+      "pr": 11,
+      "expected_head": "a6443181d7f64ff4e0b0e7e19bad2a36d40f635f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "israel-sovereign-ai",
+      "pr": 11,
+      "expected_head": "54e799c789eeb6fb5cec884ea6533e77fb3c690c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "jamaica-sovereign-ai",
+      "pr": 11,
+      "expected_head": "6f0e0f1f495d103692a2b757f0934c254a730aee",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "italy-sovereign-ai",
+      "pr": 11,
+      "expected_head": "90c44d14b6314892b3ff30305f5f1ec147297efc",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "japan-sovereign-ai",
+      "pr": 11,
+      "expected_head": "a9096065f24c5790d836dee4dfba1b6bf2cf48ad",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "jarsol-web4-automaton",
+      "pr": 20,
+      "expected_head": "5016ffb0170e9fc2821c13a22d5229ca45880014",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "jordan-sovereign-ai",
+      "pr": 11,
+      "expected_head": "c3b5969e9d09b3005aaf104a6cdb2b0cf961f2b9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "kazakhstan-sovereign-ai",
+      "pr": 11,
+      "expected_head": "32a497f8988872d1827c65cfdd638fa10611ff1d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "kiribati-sovereign-ai",
+      "pr": 11,
+      "expected_head": "d553ecc6e4b6750dcc657b5d84ee9324e7b36129",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "kenya-sovereign-ai",
+      "pr": 11,
+      "expected_head": "dcd04a8e7fbefcf40e1d44236fcc65006620f525",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "kuwait-sovereign-ai",
+      "pr": 11,
+      "expected_head": "ede348b45d5e91b7bfc1861a156faca359c58995",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "kyrgyzstan-sovereign-ai",
+      "pr": 11,
+      "expected_head": "2fffd133b41f781452f512472c11f1029add0651",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "laos-sovereign-ai",
+      "pr": 11,
+      "expected_head": "01ce9785c80491c28bbb33cb7f3036913897a91d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "latvia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "45b68a49e2becd61d5c76e232d488fcfafcab3a5",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "lebanon-sovereign-ai",
+      "pr": 11,
+      "expected_head": "560c7790f19da10a9ec6a66cb0ec368e262a5b83",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "lesotho-sovereign-ai",
+      "pr": 11,
+      "expected_head": "56da0b0d5b06521dedde35bd91b89408110d576e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "libya-sovereign-ai",
+      "pr": 11,
+      "expected_head": "b925d90660cad7132867e0342c8c649b775f4729",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "liberia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "dd7f43ac53e61fc55b04e36a5f5982d8356fe7e7",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "luxembourg-sovereign-ai",
+      "pr": 12,
+      "expected_head": "7de3297dce1afd6ea225aa1b8ace1b5478242dcf",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "lithuania-sovereign-ai",
+      "pr": 11,
+      "expected_head": "4264ba4fd39128fe00e3f5f9efb11902addcc31e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "maldives-sovereign-ai",
+      "pr": 11,
+      "expected_head": "96cf22c97b904cab42d7a844448244fa94d9d075",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "liechtenstein-sovereign-ai",
+      "pr": 11,
+      "expected_head": "04db0b2f9c5219c394b4d515b69a6fcba0aebf30",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "malaysia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "a813a54c77f32dbc4aaec4095fca70e1b9a8d58e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "madagascar-sovereign-ai",
+      "pr": 11,
+      "expected_head": "96cf66784d4fb1f8ccdeb63778230dca859fe342",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "malawi-sovereign-ai",
+      "pr": 11,
+      "expected_head": "835961c204b9f6faed1c4e38653fd33d84228c69",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "mali-sovereign-ai",
+      "pr": 11,
+      "expected_head": "afe595ce3efb5d47f55f307291604853188dff6b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "malta-sovereign-ai",
+      "pr": 11,
+      "expected_head": "3a131b45fbac921964d57beb161d0dc54a3eab41",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "marshall-islands-sovereign-ai",
+      "pr": 11,
+      "expected_head": "15d1639ad54af98300e53b586a198730569a1ae2",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "martins-algorithm",
+      "pr": 13,
+      "expected_head": "07bda0e720d733be502af11edd1ec22e3aec2901",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "mauritius-sovereign-ai",
+      "pr": 11,
+      "expected_head": "e92f850e510ed18870b2c0a6e79d9591d715d6a2",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "mexico-sovereign-ai",
+      "pr": 11,
+      "expected_head": "267a07d0d255aa11ffffc5f83aa08279d1aea19d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "mauritania-sovereign-ai",
+      "pr": 11,
+      "expected_head": "274ec15d46a3fbf5db70585e89430e8a2b04c739",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "micronesia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "8d305371e0223ef798f3d418b897035ab21e4653",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "moldova-sovereign-ai",
+      "pr": 10,
+      "expected_head": "4f6e030070b7be60f7e2d3620c5c95ce45a36231",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "morocco-sovereign-ai",
+      "pr": 11,
+      "expected_head": "5d896470335a87e18d4980232887ff96a7cfeb4b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "mongolia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "21de9067c940cc74384705f7c5d9fb1d0a25e500",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "monaco-sovereign-ai",
+      "pr": 11,
+      "expected_head": "97d5f5d7793e29cc52b6da7920f1ce16c624e940",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "Moolnivashi-AI",
+      "pr": 7,
+      "expected_head": "9e3270e06613c928db9c289375eec072e3113ffd",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "mother-teresa-ai",
+      "pr": 11,
+      "expected_head": "2b0c3f974c79dec31b40ed97f403b5f39fe78736",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "montenegro-sovereign-ai",
+      "pr": 11,
+      "expected_head": "a7d95c856a80151692f7429f03eee3e822490d82",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "myanmar-sovereign-ai",
+      "pr": 11,
+      "expected_head": "4b2a888af1cfb37934eaac8627f5f93dc16dea47",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "mozambique-sovereign-ai",
+      "pr": 11,
+      "expected_head": "354880fcb5f938da42acd38d9ed748c95831f4a1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "nepal-sovereign-ai",
+      "pr": 11,
+      "expected_head": "096ab46a8e0b5183d4e1f5e070d558fa6275ed91",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "namibia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "8cb368eb2d837f637ec94cb31302245d30899c6d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "new-zealand-sovereign-ai",
+      "pr": 11,
+      "expected_head": "467b39dcf8b90fed85ba387a8b37bdb41b32840f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "netherlands-sovereign-ai",
+      "pr": 11,
+      "expected_head": "b7378472fab492da2de351269e3d2adb538bd28e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "nicaragua-sovereign-ai",
+      "pr": 11,
+      "expected_head": "07c77d53d01ba88add7978002adb094fa4ba9f08",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "nigeria-sovereign-ai",
+      "pr": 11,
+      "expected_head": "1b39365bb6beb3b7cc875e1d2d10ed6765d2713f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "nauru-sovereign-ai",
+      "pr": 11,
+      "expected_head": "971b3a87aa2ef83d5410b145b17ed085fd9c41bc",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "niger-sovereign-ai",
+      "pr": 11,
+      "expected_head": "b146037c98963adf52d25f7250234752043ef8ac",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "north-korea-sovereign-ai",
+      "pr": 11,
+      "expected_head": "97465a0d9c376e7bf21ab1b02e9741d44c6b6047",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "norway-sovereign-ai",
+      "pr": 11,
+      "expected_head": "269d059896cff9c86fc0cd18698129732496c1bd",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "north-macedonia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "2f1e047f5e9076cd7fa993c706470533b30f9d56",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "oman-sovereign-ai",
+      "pr": 11,
+      "expected_head": "ca14d2aaa4c756c8cdb7d1e0ddda31611d07d4f6",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "pakistan-sovereign-ai",
+      "pr": 11,
+      "expected_head": "2aa1a82520b757c9c3a28d581f4d40924bad945e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "palau-sovereign-ai",
+      "pr": 11,
+      "expected_head": "b22175b669fe0b66d139bb485cdf45479a07ba67",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "panama-sovereign-ai",
+      "pr": 11,
+      "expected_head": "c3788525954fdfab2d29eb24052e1ccf214bef48",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "paraguay-sovereign-ai",
+      "pr": 11,
+      "expected_head": "6964c12cf6ba19d40a7a4acd1f3d533e408a392c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "palestine-sovereign-ai",
+      "pr": 11,
+      "expected_head": "ac4f7bb47bdd5db69556da79e6cc217ef117416c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "pensionquantum-ai",
+      "pr": 7,
+      "expected_head": "ee50f5508f4f2d118243f52e9b4c6ea6f31f9678",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "peru-sovereign-ai",
+      "pr": 11,
+      "expected_head": "a0ba55ea29029c6ccada499b88b0be245225725d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "papua-new-guinea-sovereign-ai",
+      "pr": 11,
+      "expected_head": "f649b8d95b655384964e341b6830df57fba6a1b9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "philippines-sovereign-ai",
+      "pr": 11,
+      "expected_head": "52760cdeb82ac30098e1dce837c935b3d095a01d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "poland-sovereign-ai",
+      "pr": 11,
+      "expected_head": "64a025c80a4020b4fae6f6b0dc21c6d810f248e7",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "portugal-sovereign-ai",
+      "pr": 11,
+      "expected_head": "05b00b0659430557a4cf95a39fce9f076fd69995",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "pope-ai",
+      "pr": 11,
+      "expected_head": "bb6f986ba6f3d1c38cb85c103d2b61e34cc21c43",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "qatar-sovereign-ai",
+      "pr": 11,
+      "expected_head": "589c9c64c8f2e95e8322e9784e84e8bb0b0a6927",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "russia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "a8449148b55ca1c5705825b54d6866390d4d1b14",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "rwanda-sovereign-ai",
+      "pr": 11,
+      "expected_head": "aa56289ef54563524709a18d886331874b9656c1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "romania-sovereign-ai",
+      "pr": 11,
+      "expected_head": "45581bdfb2599c354826c2104acebbf2dc965b9e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "saint-kitts-nevis-sovereign-ai",
+      "pr": 11,
+      "expected_head": "dd98a1539a4604e3e87f2eb47963e812d911af89",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "saint-lucia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "c31cb7f073bfa95b437abbae1ae479436d4fd88b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "samoa-sovereign-ai",
+      "pr": 11,
+      "expected_head": "d6aff3f004235273a0c147878b1c287da8d0f646",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "saint-vincent-grenadines-sovereign-ai",
+      "pr": 11,
+      "expected_head": "d297b0f28277a7f484463a7592982cd658226138",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "san-marino-sovereign-ai",
+      "pr": 11,
+      "expected_head": "8e521f103c924669f4978713e4e7a242ad970eeb",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "sao-tome-principe-sovereign-ai",
+      "pr": 11,
+      "expected_head": "9d143407eb9ba0fef3542519451dc87c274d6264",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "saudi-arabia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "647a7a35e26cb3fd50e95eb0a96a3f048899525b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "scstobcminority-ai",
+      "pr": 12,
+      "expected_head": "8079ba41d3ade8fa626bbe93064286470d83afdb",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "serbia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "861e3197d4a7bb19741608e46ad54c06f0701777",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "seychelles-sovereign-ai",
+      "pr": 11,
+      "expected_head": "ca7bdb6da6aa77f79da3b026ad0480dd37dd4a53",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "singapore-sovereign-ai",
+      "pr": 11,
+      "expected_head": "a8a5e0ae12c2b0b6bb6c6a3d4f511c3a6d148e2d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "senegal-sovereign-ai",
+      "pr": 11,
+      "expected_head": "7500907f7d5c008124e15cf44265884d680db9a3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "sierra-leone-sovereign-ai",
+      "pr": 11,
+      "expected_head": "da02f69789f1e2ff528912a913cbf2706606880f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "slovakia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "fc651a6328b12c313b5fc4495a540498d3e52b1c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "slovenia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "b168c1cefbbb22c99365a2c51f666ab24cd98219",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "south-africa-sovereign-ai",
+      "pr": 11,
+      "expected_head": "d084602696131f03b80d1ffb7c54a78302d26bac",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "somalia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "36f673039df8bde19c86439d8dc81a11f81c2f5a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "south-korea-sovereign-ai",
+      "pr": 11,
+      "expected_head": "bf35bc9c383ba1357f96d3c5bed958bba1e02e20",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "spain-sovereign-ai",
+      "pr": 11,
+      "expected_head": "f68c85e2ea0b44ae0e2b45c8ec409ce329738d42",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "south-sudan-sovereign-ai",
+      "pr": 11,
+      "expected_head": "7af795fb04438f373f69dd71d83a130a0de4b16e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "solomon-islands-sovereign-ai",
+      "pr": 11,
+      "expected_head": "4caffba00ace2d1eeed1ae14dcecf40af26c464a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "sri-lanka-sovereign-ai",
+      "pr": 11,
+      "expected_head": "0b0011e90cc38513c6c2373454568918085d96f8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "sudan-sovereign-ai",
+      "pr": 11,
+      "expected_head": "83b72cb79bbd00b324cb7782ab6b6f87854d7b42",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "suriname-sovereign-ai",
+      "pr": 11,
+      "expected_head": "9ee03f6f226dba684228510bab73a7554ae498c9",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "sweden-sovereign-ai",
+      "pr": 11,
+      "expected_head": "ec5d7d891c2e8e96cd32c652950afe4e32487f1f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "switzerland-sovereign-ai",
+      "pr": 11,
+      "expected_head": "009a75fa5b3f71fd8616a750a4da78d51ce6421e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "syria-sovereign-ai",
+      "pr": 11,
+      "expected_head": "b536027f41395c06f73d280b953c967a5a152bf3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "tanzania-sovereign-ai",
+      "pr": 11,
+      "expected_head": "9aa6fb9efbc15a08f2c5f5638772ed503ba2a601",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "timor-leste-sovereign-ai",
+      "pr": 11,
+      "expected_head": "858f15f30ec3c3f61e98ffe602b09a6d052bf6b1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "thailand-sovereign-ai",
+      "pr": 11,
+      "expected_head": "b61f3a6ab43195612a250a88481bed14ffd09356",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "tonga-sovereign-ai",
+      "pr": 11,
+      "expected_head": "24c15964a2da7ff521728c99fbac5084455646f0",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "trinidad-tobago-sovereign-ai",
+      "pr": 11,
+      "expected_head": "fec7728d37cebc4659c7dd76f90a439c585d498a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "togo-sovereign-ai",
+      "pr": 11,
+      "expected_head": "ebc7c5676e2d6a7b8fa201461f175c053eb480d2",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "tunisia-sovereign-ai",
+      "pr": 10,
+      "expected_head": "2d8b23f3b2ae570915078b6196f05f43b1415fe3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "tuvalu-sovereign-ai",
+      "pr": 11,
+      "expected_head": "89f9b1693d1a9ed0de9f19eb479d1bd0271f159e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "turkey-sovereign-ai",
+      "pr": 11,
+      "expected_head": "571c9f428bd610a833953f80df1f2bc96b281717",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "uae-sovereign-ai",
+      "pr": 11,
+      "expected_head": "c0d0822753b8e59a7f9759127e9f91c9ebc7b091",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "turkmenistan-sovereign-ai",
+      "pr": 11,
+      "expected_head": "0d986c8b7551672989624c63155c145ea15bc252",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "uganda-sovereign-ai",
+      "pr": 11,
+      "expected_head": "7b1666fa1cf49dd85be63b1280fdda4b4ac1f255",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "uhi-algorand-protocol",
+      "pr": 7,
+      "expected_head": "3a1457bd7591567daa40e979471bba8f282e5d40",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "united-kingdom-sovereign-ai",
+      "pr": 11,
+      "expected_head": "11ca732a020297b0182d2f8d40d08d73b89760f3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ukraine-sovereign-ai",
+      "pr": 11,
+      "expected_head": "2e6ea63df550eedb1f2ed792c3539b3148ef4111",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "uruguay-sovereign-ai",
+      "pr": 11,
+      "expected_head": "4015333612b0cae0c16e0e7454e3353491266813",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "united-states-sovereign-ai",
+      "pr": 11,
+      "expected_head": "9109c52f2ec511468da48c14e1566acda540d3de",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "uzbekistan-sovereign-ai",
+      "pr": 11,
+      "expected_head": "22b43a690660e35bafdcaf0c5ec71ce92aaabc11",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "vatican-city-sovereign-ai",
+      "pr": 12,
+      "expected_head": "72182688ae5aa14e34e8961ec60c9291e93c65d6",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "vanuatu-sovereign-ai",
+      "pr": 11,
+      "expected_head": "57692bcbe7699cc72bf6eaaefacbd15e89177f67",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "vietnam-sovereign-ai",
+      "pr": 11,
+      "expected_head": "39a39a4f9e70bcfb64d7ee96ae330b4cace8b242",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "venezuela-sovereign-ai",
+      "pr": 11,
+      "expected_head": "dd65a188907c9548f9486e728da8b2f17cdb6b90",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "yemen-sovereign-ai",
+      "pr": 11,
+      "expected_head": "5aa26354be309674c1159d213aa3bf5746b60803",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "zimbabwe-sovereign-ai",
+      "pr": 16,
+      "expected_head": "9a14026415a66798bef590aad67dd19a8b766ea6",
+      "scope": "PROJECT_SPECIFIC_REVIEW",
+      "release_hold": true
+    },
+    {
+      "repo": "otter-fluid-liquidity",
+      "pr": 11,
+      "expected_head": "7bf9047e32b83a64999dd46cc83897018762a04c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "zambia-sovereign-ai",
+      "pr": 11,
+      "expected_head": "2cd3f22a467c1568167efc383feb81c91217f998",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "quantum-teleportation-p2p",
+      "pr": 11,
+      "expected_head": "ff4a97c35ef138eb159e9e2d94878d6ad577720b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "halcyon-tranquility-balancer",
+      "pr": 11,
+      "expected_head": "ff83f489c3773613d58aaf9f72e6c50222cc8b34",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "new-horizons-kuiper-link",
+      "pr": 11,
+      "expected_head": "7105977ee4641c579df40f2d3d9f0f0660be8ad2",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "leviathan-deep-pool",
+      "pr": 11,
+      "expected_head": "d609b592ee18d0360650a07ece1485298b771f04",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "loop-quantum-gravity-mesh",
+      "pr": 11,
+      "expected_head": "451984c76cc03f20949edfa58e6efd9aab459108",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "panthera-stealth-zkp",
+      "pr": 11,
+      "expected_head": "5196bd873cbf7eff66ce2f4897f09781778b0ce8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "juice-jupiter-icy-explorer",
+      "pr": 11,
+      "expected_head": "40b27eb1a2f226d5ff52591dc4b6345b8ccd36a3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "mink-stream-cipher",
+      "pr": 11,
+      "expected_head": "ebe4595cbbea5184829b8097253884260c253c4d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "ros-bridge-agentic-robotics",
+      "pr": 11,
+      "expected_head": "546466f73d3fc3fe2fa6600c68167f031fbf4466",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "graviton-curvature-anchor",
+      "pr": 11,
+      "expected_head": "8caad72f3321c8015154275abb5545cbcf40a871",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "quantum-dot-cellular-array",
+      "pr": 11,
+      "expected_head": "ef0994b3570492f3e015121b82f7d26228b8f40a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "mercury-speed-quic",
+      "pr": 11,
+      "expected_head": "1bb04a47fe4c8a86635de230b8608462415648d3",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "minkowski-spacetime-ledger",
+      "pr": 11,
+      "expected_head": "e87947e92b07efa9e01e778cf2e37e58888ce005",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "pegasus-celestial-stream",
+      "pr": 11,
+      "expected_head": "7a355cecf7961c100f4a7bdc253dbab424e474d4",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hummingbird-quantum-frequency",
+      "pr": 11,
+      "expected_head": "88adae5e6676bcd0dc8fdb2a431622c7c207f68c",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "karel-recursive-synthesizer",
+      "pr": 11,
+      "expected_head": "59ddcd4c3ddeb1d06ef86c2b17e8177ded026fbc",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "struthio-anchor-node",
+      "pr": 11,
+      "expected_head": "58757762cdc90437a8063a0c7aed67daf3c3f4b1",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "parus-major-micro-agent",
+      "pr": 11,
+      "expected_head": "e0ef9474e4ad8004bc120defc23b982800f6818a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "squilla-mantis-punch-tx",
+      "pr": 11,
+      "expected_head": "f504a8934fc5889d47dc81d623ff0572c708e08a",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "porcupine-quill-defense",
+      "pr": 11,
+      "expected_head": "5faa806d062990e84ea8bf90238b54587219773e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "dingo-gossip-stream",
+      "pr": 11,
+      "expected_head": "19239846ce388d7438387e816e4b908a8c7ace74",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "gazelle-speed-dispatcher",
+      "pr": 11,
+      "expected_head": "3a6aa16fd7b59b5a198f701f4cf16025271f4a41",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "felis-quantum-reflex",
+      "pr": 11,
+      "expected_head": "b0b4631283b7ea432055a3e46cb212c02a24ec4b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "beaver-block-builder",
+      "pr": 11,
+      "expected_head": "00c381b001e4523697112cfab5cbff67d49ebd25",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "physeter-deep-dive-archive",
+      "pr": 11,
+      "expected_head": "cf67c3afcfea6b1ba3944cff7b0752ba8267637d",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "centaur-human-agent-bridge",
+      "pr": 11,
+      "expected_head": "a4e9a01f186f06d50123f00288f9e46c5bda95c7",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "fenrir-chain-breaker",
+      "pr": 11,
+      "expected_head": "6328bf7158a95aa30a6b31da1557517bb8aa2e7e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "dragon-hoard-treasury",
+      "pr": 11,
+      "expected_head": "31715c8bc391150e5ac004366530edac638c3d36",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "aquila-apex-watcher",
+      "pr": 11,
+      "expected_head": "cc0066b86c8ae7478dd5d2080edec14bc52a1878",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "passer-ubiquitous-client",
+      "pr": 11,
+      "expected_head": "641f3e896203416ef54aee4ae873eb0d1c12d55e",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "vulture-liquidator-bot",
+      "pr": 11,
+      "expected_head": "1bc0a4bdaebab766e14f606830f65238b5ce4411",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "apus-swift-dispatcher",
+      "pr": 11,
+      "expected_head": "ec7abc66592226be95079c825a343567dfd054b6",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "apteryx-stealth-kernel",
+      "pr": 11,
+      "expected_head": "ff3803d3d194ad31854cfe050ed7303ffbeb756f",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "erithacus-redbreast-sentinel",
+      "pr": 11,
+      "expected_head": "22e3b5343c16dd03a44c8705d113e7608199e625",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "anglerfish-deep-lure-canary",
+      "pr": 11,
+      "expected_head": "fbe64bb06dbf017319b2df125cd7eb5c245b12ee",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "betta-splendens-dueling-ai",
+      "pr": 11,
+      "expected_head": "e79842af3c5423889e7a752a61f960f70edfae81",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "brooks-subsumption-agent",
+      "pr": 11,
+      "expected_head": "bee32899b58e05fc15d108a67aa1f5a637d796cf",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "thunnus-bluefin-streamer",
+      "pr": 11,
+      "expected_head": "efa157313fedae6eb72bee1c3bbd3c80d361a37b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "torpedo-electric-spark",
+      "pr": 11,
+      "expected_head": "854a78664f22a9e374f0f488b7925e67c19805f8",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "bionic-cochlea-stream",
+      "pr": 11,
+      "expected_head": "8b1745742c63887eb5393efb58fe7624dd8bad66",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "voyager-deep-space-beacon",
+      "pr": 11,
+      "expected_head": "01e56715e983958a3f43552bd283c1adaa6674ca",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hippocampus-spatial-db",
+      "pr": 11,
+      "expected_head": "f6af39035c27d388f1d5c2b2efa83af4abda4836",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "electrolocation-field-read",
+      "pr": 11,
+      "expected_head": "693ae87f17b68da840ddcbf6cd68e3e7f8901603",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "vestibular-spatial-balance",
+      "pr": 11,
+      "expected_head": "f71affd03dd7261373d395e129425dc4b2c8f773",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "enzymatic-reaction-gate",
+      "pr": 11,
+      "expected_head": "e51fa1f8df410332f709ae207a908cd4847e4dd7",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "hilbert-infinite-space",
+      "pr": 11,
+      "expected_head": "d3cbd74e35ab52d6c07f3031eb1e88050662f6de",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "anyon-braiding-quantum-gate",
+      "pr": 11,
+      "expected_head": "99768dcce24fa5a9e6e9cbe4bd29da6e74f2ea7b",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "amygdala-threat-sentinel",
+      "pr": 11,
+      "expected_head": "0b08042e9883dabe599806c641b9ce2f3e98a893",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    },
+    {
+      "repo": "vacuum-decay-circuit-break",
+      "pr": 11,
+      "expected_head": "eb98bc16c5d8327414037c96f28b965f321776bd",
+      "scope": "SOURCE_SECURITY",
+      "release_hold": true
+    }
+  ]
+}

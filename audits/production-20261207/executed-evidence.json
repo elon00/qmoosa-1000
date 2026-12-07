@@ -1,0 +1,46 @@
+{
+  "version_three": {
+    "repositories": 597,
+    "test_executions": 25752,
+    "shared_suites": {
+      "generic": {
+        "repositories": 405,
+        "cases_each": 56
+      },
+      "sovereign": {
+        "repositories": 192,
+        "cases_each": 16
+      }
+    },
+    "fleet_run_id": 47768014655,
+    "pilot_run_id": 47767735691
+  },
+  "latest_emission": {
+    "repo": "prosthetic-sensory-feedback",
+    "head_sha": "3404b8f03a464b80a76e7072cfb4ab191ebb9ff0",
+    "workflow_run_id": 47782012250,
+    "job_id": 146503898305,
+    "passed": 62,
+    "failed": 0,
+    "url": "https://github.com/elon00/prosthetic-sensory-feedback/actions/runs/47782012250",
+    "scope": "Complete Python suite including six new emission edge cases on the published version-four source"
+  },
+  "native_tls": {
+    "head_sha": "2a1cd92b2a06534d8bfab1548a7da72193798f26",
+    "run_id": 47774205714,
+    "passed": 29,
+    "failed": 0,
+    "url": "https://github.com/elon00/qmoosa-pqc-hybrid-tls-engine/actions/runs/47774205714",
+    "scope": "Authenticated native TLS, negatives, nonce bounds, RFC 8448; before registry/workflow follow-up"
+  },
+  "registry": {
+    "source_blob": "92bb58f426d25705bd79c047cd645b111cba58b3",
+    "shared_theorems": 19,
+    "semantic_audit_declarations": 140,
+    "executed_foundry_tests": 11,
+    "fuzz_properties": 2,
+    "fuzz_runs_each": 256,
+    "reference_run_id": 47768808407,
+    "scope": "Abstract manually mapped registry model; no bytecode or TLS proof"
+  }
+}

@@ -1,0 +1,41 @@
+name: Read-only portfolio CI and review snapshot
+on:
+  push:
+    branches: ["audit/production-rollout-20261207-f9f43bb"]
+    paths:
+      - "audits/production-20261207/expected-pr-heads.json"
+      - "tools/production_remediation/snapshot_readiness.py"
+      - ".github/workflows/snapshot-portfolio-readiness.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  pull-requests: read
+  checks: read
+  statuses: read
+concurrency:
+  group: portfolio-status-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  snapshot:
+    if: github.repository_owner == 'elon00'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Read CI and review metadata for the exact owned PR manifest
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python tools/production_remediation/snapshot_readiness.py --manifest audits/production-20261207/expected-pr-heads.json --output portfolio-ci-snapshot
+      - name: Preserve metadata and explicit unknown states
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: portfolio-ci-review-snapshot
+          path: portfolio-ci-snapshot/
+          if-no-files-found: error
+          retention-days: 30
