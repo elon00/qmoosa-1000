@@ -46,8 +46,7 @@ def safe_env(root: Path | None = None) -> dict[str, str]:
     env = {key: value for key, value in os.environ.items()
            if not any(word in key.upper() for word in ("TOKEN", "PASSWORD", "SECRET", "PRIVATE_KEY"))}
     env.update({"CI": "true", "QMOOSA_DEPLOY": "disabled", "PYTHONUTF8": "1"})
-    if root is not None:
-        env["PYTHONPATH"] = str(root / "src") + os.pathsep + str(root)
+    env.pop("PYTHONPATH", None)
     return env
 
 
@@ -111,6 +110,28 @@ def apply_repairs(root: Path) -> str:
         family = "sovereign"
     else:
         raise ValueError("Repository is outside the two reviewed source families")
+
+    workflow_repairs = {
+        ".github/workflows/global-readiness.yml": ("3e0b2ebab3fbcd862cf7846fea595632e9fcac16", "global_workflow.yml"),
+        ".github/workflows/dapp-ci.yml": ("266c08b1312407c4d0b5715674341be5f4a97645", "dapp_workflow.yml"),
+    }
+    if family == "generic":
+        workflow_repairs[".github/workflows/codeql_reality_gate.yml"] = ("0f02a5ed690bf1583251a818ccce6bd354e73a93", "generic_codeql.yml")
+    else:
+        workflow_repairs[".github/workflows/codeql-reality-check.yml"] = ("3ab4e60d0ea4184f2d15410a347232b857754c1e", "sovereign_codeql.yml")
+    patch_table(root, workflow_repairs)
+    configuration = root / "pytest.ini"
+    if configuration.exists():
+        raise ValueError("Existing pytest configuration requires review")
+    configuration.write_bytes((TEMPLATES / "pytest.ini.txt").read_bytes())
+    package_path = root / "package.json"
+    package = json.loads(package_path.read_text(encoding="utf-8"))
+    scripts = package.setdefault("scripts", {})
+    for key, command in list(scripts.items()):
+        if isinstance(command, str) and any(marker in command for marker in ("unittest", "pytest", "test_reality_suite.py", "reality_check_harness.py")):
+            scripts[key] = "python -m pytest -q"
+    scripts["test:python"] = "python -m pytest -q"
+    package_path.write_text(json.dumps(package, indent=2) + "\n", encoding="utf-8")
 
     requirements = root / "requirements.txt"
     lines = requirements.read_text(encoding="utf-8-sig").splitlines()
@@ -207,7 +228,7 @@ def repair_one(item: dict) -> dict:
                 return result
             # Stage only to inspect an exact immutable proposed tree; no commit or push.
             required(["git", "add", "-u"], root)
-            required(["git", "add", "--", "SECURITY_READINESS.json", "tools/require_release_evidence.py"], root)
+            required(["git", "add", "--", "SECURITY_READINESS.json", "tools/require_release_evidence.py", "pytest.ini"], root)
             changed = subprocess.check_output(["git", "diff", "--cached", "--name-only", "-z"], cwd=root).decode("utf-8").split("\0")
             entries = []
             for name in changed:

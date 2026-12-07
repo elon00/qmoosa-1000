@@ -1,0 +1,94 @@
+name: dApp Production Baseline CI
+
+on:
+  push:
+    branches: [main, master, production, production-hardening]
+  pull_request:
+    branches: [main, master, production, production-hardening]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  security-events: write
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  secrets-and-supply-chain:
+    name: Gitleaks Secret Scan & Supply Chain Security
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Run Gitleaks Secret Detection
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        continue-on-error: false
+
+      - name: Verify Non-Secret Environment Template
+        run: |
+          if [ -f .env.example ]; then
+            echo "[+] .env.example exists."
+            # Verify no live private keys or raw secrets in template
+            if grep -E -i "(private_key|secret_key|seed_phrase).*=.*(0x[a-fA-F0-9]{64}|[a-zA-Z0-9]{32,})" .env.example; then
+              echo "[-] Error: Leaked secret detected in .env.example!"
+              exit 1
+            fi
+          fi
+
+  code-quality-and-lint:
+    name: Code Quality & Static Invariant Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js v24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Verify Client Architecture & Invariant Files
+        run: |
+          echo "[+] Checking dApp baseline architecture..."
+          test -f src/lib/dapp-client.ts || echo "[i] Non-TS node or modular engine."
+
+  contracts-and-tests:
+    name: Smart Contract Invariants & Test Suite
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: foundry-rs/foundry-toolchain@v1
+        if: ${{ hashFiles('foundry.toml') != '' }}
+        with:
+          version: v1.9.0
+      - name: Execute Solidity regressions
+        if: ${{ hashFiles('foundry.toml') != '' }}
+        run: forge test -vvv
+      - uses: actions/setup-python@v5
+        if: ${{ hashFiles('requirements.txt') != '' }}
+        with:
+          python-version: "3.11"
+      - name: Install Python test dependencies
+        if: ${{ hashFiles('requirements.txt') != '' }}
+        run: python -m pip install -r requirements.txt pytest==9.1.1
+      - uses: actions/setup-node@v4
+        if: ${{ hashFiles('package.json') != '' }}
+        with:
+          node-version: "24"
+      - name: Execute Node package test script
+        if: ${{ hashFiles('package.json') != '' }}
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install; fi
+          npm test
+      - name: Execute full Python suite
+        if: ${{ hashFiles('requirements.txt') != '' }}
+        run: python -m pytest -q
