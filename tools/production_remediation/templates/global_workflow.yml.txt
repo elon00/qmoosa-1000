@@ -83,7 +83,10 @@ jobs:
       - uses: dtolnay/rust-toolchain@stable
       - name: Cargo Check & Test
         run: |
-          if [ -f "Cargo.toml" ]; then cargo check --all-targets && cargo test; fi
+          if [ -f "Cargo.toml" ]; then
+            cargo check --all-targets
+            cargo test
+          fi
           if [ -f "program/Cargo.toml" ]; then cargo test --manifest-path program/Cargo.toml; fi
 
   blockchain-smart-contract-ci:

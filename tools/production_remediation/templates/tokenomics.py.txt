@@ -3,6 +3,7 @@
 One year has one fixed emission budget. Repeated calls and burns cannot reopen
 the budget. A persistent, transactional ledger is required for a mint service.
 """
+import math
 from decimal import Decimal, InvalidOperation
 from threading import Lock
 
@@ -23,6 +24,8 @@ class SustainableTokenomicsEngine:
         self._decay = _number(annual_decay)
         if self._decay > 1:
             raise ValueError("Annual decay must be between zero and one")
+        if not math.isfinite(float(self._initial)):
+            raise ValueError("Initial supply exceeds the supported reporting range")
         self._supply = self._initial
         self._minted_by_year: dict[int, Decimal] = {}
         self._last_year = 0
@@ -40,18 +43,33 @@ class SustainableTokenomicsEngine:
         with self._lock:
             if year < self._last_year:
                 raise ValueError("Elapsed years cannot move backwards")
-            budget = self._initial * Decimal("0.05") * (self._decay ** year)
+            multiplier = Decimal(1) if year == 0 else self._decay ** year
+            budget = self._initial * Decimal("0.05") * multiplier
             used = self._minted_by_year.get(year, Decimal(0))
             approved = min(requested, max(Decimal(0), budget - used))
+            next_supply = self._supply + approved
+            if not math.isfinite(float(next_supply)):
+                raise ValueError("Mint exceeds the supported reporting range")
             self._minted_by_year[year] = used + approved
             self._last_year = year
-            self._supply += approved
+            self._supply = next_supply
             self.circulating_supply = float(self._supply)
             return float(approved)
+
+    @property
+    def circulating_supply_exact(self) -> Decimal:
+        """Immutable exact view for callers that cannot use a rounded float."""
+        with self._lock:
+            return self._supply
 
     def execute_burn(self, amount: float) -> None:
         qty = _number(amount)
         with self._lock:
+            # A request for the currently reported full balance consumes the exact
+            # balance, including sub-float dust. Larger requests remain invalid.
+            reported = Decimal(str(float(self._supply)))
+            if qty > 0 and qty == reported:
+                qty = self._supply
             if qty <= 0 or qty > self._supply:
                 raise ValueError("Burn must be positive and cannot exceed supply")
             self._supply -= qty

@@ -144,6 +144,7 @@ def apply_repairs(root: Path) -> str:
     if family == "generic":
         lines.append("eth-utils==6.0.0")
         (root / "tests/test_rpc_qr_regressions.py").write_bytes((TEMPLATES / "rpc_qr_tests.py.txt").read_bytes())
+        (root / "tests/test_tokenomics_edges.py").write_bytes((TEMPLATES / "tokenomics_edges.py.txt").read_bytes())
     requirements.write_text("\n".join(lines) + "\n", encoding="utf-8")
     deploy = root / ".github/workflows/testnet-mainnet-deploy.yml"
     if not deploy.is_file() or blob_sha(deploy.read_bytes()) != DEPLOY_HASH:
@@ -161,6 +162,8 @@ def apply_repairs(root: Path) -> str:
             "No implemented deployment adapter or independently verified deployment evidence",
             "NIST known-answer vector coverage and independent security review remain outstanding",
             "Runtime integration, persistence and complete implementation correspondence require verification",
+            "Existing generic Lean mint models have not been reconciled to the actual governedMint authorization, cooldown, recipient and supply-relative limit",
+            "Solidity token annual-emission claims and absent Foundry configuration require separate remediation",
             "No live RPC-provider, model-provider or wallet-session evidence has been produced",
         ],
     }
@@ -188,7 +191,7 @@ def interpreter(root: Path) -> Path:
 def repair_one(item: dict) -> dict:
     repo, sha = item["repo"], item["head_sha"]
     result = {"repo":repo, "pr":item["pr"], "head_sha":sha,
-              "observed_run":os.environ.get("GITHUB_RUN_ID"), "production_ready":False}
+              "observed_run":os.environ.get("GITHUB_RUN_ID"), "production_ready":False, "version":4}
     if not re.fullmatch(r"[A-Za-z0-9_.-]+", repo) or not re.fullmatch(r"[0-9a-f]{40}", sha):
         return dict(result, status="BLOCKED_INVALID_MANIFEST")
     with tempfile.TemporaryDirectory(prefix="qmoosa-verify-") as temporary:
@@ -238,7 +241,7 @@ def repair_one(item: dict) -> dict:
             required(["git", "add", "-u"], root)
             required(["git", "add", "--", "SECURITY_READINESS.json", "tools/require_release_evidence.py", "pytest.ini"], root)
             if result["family"] == "generic":
-                required(["git", "add", "--", "tests/test_rpc_qr_regressions.py"], root)
+                required(["git", "add", "--", "tests/test_rpc_qr_regressions.py", "tests/test_tokenomics_edges.py"], root)
             changed = subprocess.check_output(["git", "diff", "--cached", "--name-only", "-z"], cwd=root).decode("utf-8").split("\0")
             entries = []
             for name in changed:
