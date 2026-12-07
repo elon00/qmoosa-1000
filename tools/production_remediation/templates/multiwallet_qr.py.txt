@@ -15,7 +15,7 @@ BASE58 = "123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz"
 
 def _amount(value) -> Decimal:
     if isinstance(value, bool):
-        raise ValueError("Amount must be positive and finite")
+        raise TypeError("Boolean values are not payment amounts")
     try:
         number = Decimal(str(value))
     except InvalidOperation as exc:

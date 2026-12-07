@@ -17,7 +17,7 @@ class AgenticChatbotOrchestrator:
             raise ValueError("A nonempty prompt is required")
         response = self.model_client.generate(user_prompt, role=role)
         if not isinstance(response, str):
-            raise ValueError("Model client must return text")
+            raise TypeError("Model client must return text")
         self.session_history.extend([
             {"role": "user", "content": user_prompt},
             {"role": "assistant", "content": response},
