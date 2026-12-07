@@ -1,0 +1,31 @@
+{
+  "attempts": [
+    {
+      "repo": "actorx-kit",
+      "pr": 6,
+      "expected_head": "c43a0be9abaaaaaff20645f86d85e3b543a36875",
+      "observed_at": "2026-12-07T08:50:43.251Z",
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "GitHub API error 405: {\"message\":\"12 of 12 required status checks are expected.\",\"documentation_url\":\"https://docs.github.com/articles/about-protected-branches\",\"status\":\"405\"}"
+          }
+        ],
+        "structuredContent": {
+          "error": "GitHub API error 405: {\"message\":\"12 of 12 required status checks are expected.\",\"documentation_url\":\"https://docs.github.com/articles/about-protected-branches\",\"status\":\"405\"}",
+          "error_code": "UNKNOWN",
+          "error_data": {
+            "message": "12 of 12 required status checks are expected.",
+            "documentation_url": "https://docs.github.com/articles/about-protected-branches",
+            "status": "405"
+          }
+        },
+        "isError": true
+      }
+    }
+  ],
+  "settings_read_result": "403 Resource not accessible by integration",
+  "owner_readonly_command": "gh api repos/elon00/actorx-kit/branches/main/protection/required_status_checks",
+  "override_used": false
+}

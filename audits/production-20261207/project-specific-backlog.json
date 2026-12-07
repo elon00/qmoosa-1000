@@ -1,0 +1,1712 @@
+{
+  "production_ready": false,
+  "count": 71,
+  "repositories": [
+    {
+      "repo": "bountyhunter-os",
+      "pr": 26,
+      "url": "https://github.com/elon00/bountyhunter-os/pull/26",
+      "head": "437b9f0029d21dcb41ea9fd7e5837bfd1cba17ba",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMoosa Reality Gate",
+          "run_id": 47302778501,
+          "job_id": 144938185728,
+          "failed_steps": [
+            "Run node scripts/qmoosa-reality-check.mjs"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "DocumentVerification999",
+      "pr": 7,
+      "url": "https://github.com/elon00/DocumentVerification999/pull/7",
+      "head": "beaac3f418975377219e5f5cf2e106ef1103b428",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47617473203,
+          "job_id": 145980784807,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47617473170,
+          "job_id": 146010920336,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ],
+      "candidate": {
+        "run_url": "https://github.com/elon00/qmoosa-1000/actions/runs/47776667261",
+        "status": "BUILD_CANDIDATE_QUEUED_AT_LAST_OBSERVATION",
+        "applied_to_project": false
+      }
+    },
+    {
+      "repo": "magical-garbage",
+      "pr": 11,
+      "url": "https://github.com/elon00/magical-garbage/pull/11",
+      "head": "e0ed0ce118c00c1adac37f627f9753c85383bae4",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Master Guardian",
+          "run_id": 47344883719,
+          "job_id": 145081862264,
+          "failed_steps": [
+            "Secret-pattern guard"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "crypto-token-bridge",
+      "pr": 7,
+      "url": "https://github.com/elon00/crypto-token-bridge/pull/7",
+      "head": "24f9dd93cc37d9442b9c00ab11c683d09bd3cb85",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "CodeQL Reality Check & Test Battery",
+          "run_id": 47315010303,
+          "job_id": 144979691481,
+          "failed_steps": [
+            "Set up job"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qec_martin",
+      "pr": 4,
+      "url": "https://github.com/elon00/qec_martin/pull/4",
+      "head": "8ab326b25c5fb6c3d4e86ce92b640facffc11da0",
+      "ci_state": "OBSERVED_ACTIONS_SUCCEEDED_SCOPE_ONLY",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": []
+    },
+    {
+      "repo": "qain-project",
+      "pr": 10,
+      "url": "https://github.com/elon00/qain-project/pull/10",
+      "head": "c848ad6e104e44e7c9ba09660cef24fc66d356e3",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "CI",
+          "run_id": 47373644234,
+          "job_id": 145182891209,
+          "failed_steps": [
+            "Lint"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "my_yellow_project",
+      "pr": 7,
+      "url": "https://github.com/elon00/my_yellow_project/pull/7",
+      "head": "65369e8142138fc1aa3471c34ebe2e9564b073bf",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "CI",
+          "run_id": 47351171381,
+          "job_id": 145103683198,
+          "failed_steps": [
+            "Lint"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qicp-equality",
+      "pr": 13,
+      "url": "https://github.com/elon00/qicp-equality/pull/13",
+      "head": "5209ccc971cce1d545c5f521db77f33aa9e82b5d",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "CI & Technical Verification",
+          "run_id": 47414141014,
+          "job_id": 145325261304,
+          "failed_steps": [
+            "Execute Complete Reality Gate Verification Suite"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47414141197,
+          "job_id": 145325254989,
+          "failed_steps": [
+            "Python Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-amm-dashboard",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-amm-dashboard/pull/7",
+      "head": "e4e263306342bf210e4d20b39c6ce7baad586122",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Dashboard Reality & Browser E2E Gate",
+          "run_id": 47374000108,
+          "job_id": 145184135787,
+          "failed_steps": [
+            "Run Static Type Verification (tsc)"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47373999939,
+          "job_id": 145199990644,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47374000153,
+          "job_id": 145184136694,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-amm-tests",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-amm-tests/pull/7",
+      "head": "1a1d699e9df9c3974dd9a93a8a254274297611d7",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47374184557,
+          "job_id": 145184785377,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Full-Spectrum Reality Gates & Adversarial CI",
+          "run_id": 47374177895,
+          "job_id": 145184758133,
+          "failed_steps": [
+            "Install dependencies with strict lockfile"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47374178101,
+          "job_id": 145215857767,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-botchain",
+      "pr": 9,
+      "url": "https://github.com/elon00/qmoosa-botchain/pull/9",
+      "head": "c3abdcf27539eaf53a0a74b72c2e7a27c9baadf2",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA Reality Gate & Autonomous DevSecOps Pipeline",
+          "run_id": 47374359316,
+          "job_id": 145216649308,
+          "failed_steps": [
+            "Run Master Engine Reality Checks"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-crosschain-protocol",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-crosschain-protocol/pull/7",
+      "head": "ef4bba9cc8ffa5ba7f03e1d86facf0e9df0d2509",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47617504887,
+          "job_id": 145980883206,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47617504889,
+          "job_id": 145981659115,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-crosschain-tests",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-crosschain-tests/pull/7",
+      "head": "4ec2778f796bc15c05240b1def428a063bb4955a",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47376926308,
+          "job_id": 145194377174,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47376926259,
+          "job_id": 145206381650,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        },
+        {
+          "workflow": "Full-Spectrum Cross-Chain Reality Gates & Invariant CI",
+          "run_id": 47376926016,
+          "job_id": 145194375051,
+          "failed_steps": [
+            "Install dependencies in tests repository"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-amm-protocol",
+      "pr": 8,
+      "url": "https://github.com/elon00/qmoosa-amm-protocol/pull/8",
+      "head": "e124506ffb95b26d9596d20738c763fa62d9470f",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Protocol verification",
+          "run_id": 47374003049,
+          "job_id": 145184147831,
+          "failed_steps": [
+            "Verify all generated SDK output is committed"
+          ]
+        },
+        {
+          "workflow": "Protocol verification",
+          "run_id": 47374003049,
+          "job_id": 145184148519,
+          "failed_steps": [
+            "Verify all generated SDK output is committed"
+          ]
+        },
+        {
+          "workflow": "Protocol verification",
+          "run_id": 47374003049,
+          "job_id": 145184148571,
+          "failed_steps": [
+            "Scan target history, merge diffs and commit/tag messages"
+          ]
+        },
+        {
+          "workflow": "Protocol verification",
+          "run_id": 47374003049,
+          "job_id": 145206375736,
+          "failed_steps": [
+            "Run python tools/release_gate.py --report reports/protocol-gate.json"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-deep-tech-ai-quantum-platform",
+      "pr": 95,
+      "url": "https://github.com/elon00/qmoosa-deep-tech-ai-quantum-platform/pull/95",
+      "head": "36aeb6869ffe53f3d75722ea09ea1180a2ef0c06",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Security",
+          "run_id": 47382660872,
+          "job_id": 145214605527,
+          "failed_steps": [
+            "Dependency audit"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-equality",
+      "pr": 15,
+      "url": "https://github.com/elon00/qmoosa-equality/pull/15",
+      "head": "a98fc18d792007f4c0af970d8f9750a67360cf27",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47383169301,
+          "job_id": 145216394777,
+          "failed_steps": [
+            "Python Tests"
+          ]
+        },
+        {
+          "workflow": "Reality Gate Verification & Release Gate",
+          "run_id": 47383169249,
+          "job_id": 145216394287,
+          "failed_steps": [
+            "Run python scripts/check.py --release"
+          ]
+        },
+        {
+          "workflow": "Reality Gate Verification & Release Gate",
+          "run_id": 47383169249,
+          "job_id": 145216395109,
+          "failed_steps": [
+            "Run python scripts/check.py --api"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47383169468,
+          "job_id": 145256996398,
+          "failed_steps": [
+            "Run test suite"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-bot",
+      "pr": 13,
+      "url": "https://github.com/elon00/qmoosa-bot/pull/13",
+      "head": "68b5a9a92494f68b2b44face5d7dae9b48d89181",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Qmoosa Bot CI/CD Pipeline",
+          "run_id": 47374182926,
+          "job_id": 145184775429,
+          "failed_steps": [
+            "Analyze Flutter Client"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47374182288,
+          "job_id": 145184771823,
+          "failed_steps": [
+            "Python Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-derivatives-tests",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-derivatives-tests/pull/7",
+      "head": "248dffdf8db17a6c8d1dfd24608bf1c20425b3e8",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47617438528,
+          "job_id": 145994199908,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47617438508,
+          "job_id": 145980681225,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-exchange",
+      "pr": 8,
+      "url": "https://github.com/elon00/qmoosa-exchange/pull/8",
+      "head": "2a59c2da22fb7140f398ed50efb1cf5ffa941aff",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Verify sandbox and deploy frontend",
+          "run_id": 47383170927,
+          "job_id": 145216402837,
+          "failed_steps": [
+            "Audit production dependencies"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47383171043,
+          "job_id": 145216402602,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-dex-aggregator-tests",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-dex-aggregator-tests/pull/7",
+      "head": "64f6c454317a2ec3d707b03049427a370dc97ef8",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47617401945,
+          "job_id": 145995131712,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47617401963,
+          "job_id": 145980573799,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-governance-tests",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-governance-tests/pull/7",
+      "head": "f442c7b797eb607632b928bc8a0169fbff6b2453",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47385693025,
+          "job_id": 145234893284,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47385692862,
+          "job_id": 145225309769,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Full-Spectrum Governance Reality Gates & Invariant CI",
+          "run_id": 47385692811,
+          "job_id": 145225310006,
+          "failed_steps": [
+            "Install dependencies in tests repository"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-fixflow",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-fixflow/pull/7",
+      "head": "9976fb59ca5fc795033c884b41257cb81c2d15e8",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Qmoosa FixFlow CI Pipeline",
+          "run_id": 47383344877,
+          "job_id": 145217016667,
+          "failed_steps": [
+            "Flutter App Analysis"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-flashloan-tests",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-flashloan-tests/pull/7",
+      "head": "5416d3641028bf4699d4c643d5c7938af2cfbd37",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47617537174,
+          "job_id": 145980988875,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47617537255,
+          "job_id": 145993247987,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-governance-protocol",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-governance-protocol/pull/7",
+      "head": "071d09f38b929f8d08ff6ca99d9e66033c3360e1",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47617591279,
+          "job_id": 145986037744,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47617591253,
+          "job_id": 145981155039,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-portfolio-controller",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-portfolio-controller/pull/7",
+      "head": "06f2bc8a0dd51a080df7c9cd431e4a1d608b74de",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA Reality Gate & Autonomous DevSecOps Pipeline",
+          "run_id": 47388354051,
+          "job_id": 145239353971,
+          "failed_steps": [
+            "Run Master Engine Reality Checks"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-pqc-hybrid-tls-tests",
+      "pr": 10,
+      "url": "https://github.com/elon00/qmoosa-pqc-hybrid-tls-tests/pull/10",
+      "head": "6243583d4a1b86e54b0a972df5aae19d3d7d3270",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47617697210,
+          "job_id": 145981491818,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47617697130,
+          "job_id": 146001089072,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-pi",
+      "pr": 20,
+      "url": "https://github.com/elon00/qmoosa-pi/pull/20",
+      "head": "ee8e2c60b112c9223754b2af4c6781963955c1d6",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47386211057,
+          "job_id": 145227111873,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Qmoosa Pi CI",
+          "run_id": 47386210250,
+          "job_id": 145227109692,
+          "failed_steps": [
+            "Frontend dependency audit"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-pqc-mldsa-tests",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-pqc-mldsa-tests/pull/7",
+      "head": "94b2405f75497dfc8c3bae7687ca739540858977",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47617745362,
+          "job_id": 145981643206,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47617745316,
+          "job_id": 145987593990,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-pqc-mlkem-dashboard",
+      "pr": 8,
+      "url": "https://github.com/elon00/qmoosa-pqc-mlkem-dashboard/pull/8",
+      "head": "f5f09b0e7972de542ac08730ffa865cd25bc01f7",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Post-Quantum Cryptography Dashboard CI Gate",
+          "run_id": 47388852886,
+          "job_id": 145236444912,
+          "failed_steps": [
+            "Run Dashboard Test Suite"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47388852885,
+          "job_id": 145236445571,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47388852927,
+          "job_id": 145252262150,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-pqc-mlkem-tests",
+      "pr": 8,
+      "url": "https://github.com/elon00/qmoosa-pqc-mlkem-tests/pull/8",
+      "head": "59a8919b8433144d192bdd8b28cb86c1dd8546ba",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47617790015,
+          "job_id": 145981781344,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47617789894,
+          "job_id": 145983203145,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-pqs",
+      "pr": 17,
+      "url": "https://github.com/elon00/qmoosa-pqs/pull/17",
+      "head": "ceee1a63985a307ae90ac983b2224a532ebc6b4f",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47617841138,
+          "job_id": 145981938358,
+          "failed_steps": [
+            "Python Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-real-estate",
+      "pr": 8,
+      "url": "https://github.com/elon00/qmoosa-real-estate/pull/8",
+      "head": "af30918758fc44f32f7015a3a9405c497a047c13",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Qmoosa Real Estate Web4 CI & Reality Verification",
+          "run_id": 47391794244,
+          "job_id": 145246814466,
+          "failed_steps": [
+            "Compile TypeScript & Vite Production Bundle"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47391793937,
+          "job_id": 145246813019,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-yield-tests",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-yield-tests/pull/7",
+      "head": "3b49fb2f14b73e70bd18ae5dc422918da390fcfd",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47618044359,
+          "job_id": 146003424704,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47618044269,
+          "job_id": 145982591887,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-stablecoin-protocol",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-stablecoin-protocol/pull/7",
+      "head": "af023a1c8fa521b61a90ab37c085bd8152e0910b",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47617959352,
+          "job_id": 145982314873,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47617959378,
+          "job_id": 145982890001,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-secret-private-compute",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-secret-private-compute/pull/7",
+      "head": "f321f29769f47e476746a4b246b92f17edd17beb",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47617905184,
+          "job_id": 145982146869,
+          "failed_steps": [
+            "Rust / Solana Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-zk-groth16-dashboard",
+      "pr": 8,
+      "url": "https://github.com/elon00/qmoosa-zk-groth16-dashboard/pull/8",
+      "head": "bdbd384a332f81298a6c705312e4a496c5547db1",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47618086502,
+          "job_id": 145985729087,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47618086531,
+          "job_id": 145982729651,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-zk-groth16-tests",
+      "pr": 7,
+      "url": "https://github.com/elon00/qmoosa-zk-groth16-tests/pull/7",
+      "head": "c37743647e1e9af90bcd45ae2560499dbcd9992a",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47618134118,
+          "job_id": 145982879266,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47618134143,
+          "job_id": 146036300449,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qstellar",
+      "pr": 7,
+      "url": "https://github.com/elon00/qstellar/pull/7",
+      "head": "4a8deaaa52e279b47325c67f0bd240a32665684b",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QSTELLAR CI & Verification",
+          "run_id": 47400097291,
+          "job_id": 145275906473,
+          "failed_steps": [
+            "Run Unified Test Suite"
+          ]
+        },
+        {
+          "workflow": "QSTELLAR Quickstart E2E",
+          "run_id": 47400097293,
+          "job_id": 145275906534,
+          "failed_steps": [
+            "Run application and contract tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qmoosa-synthetics-protocol",
+      "pr": 8,
+      "url": "https://github.com/elon00/qmoosa-synthetics-protocol/pull/8",
+      "head": "e053633cf5d08b918052cbf82eed82d1081cc87c",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47617999842,
+          "job_id": 146017496942,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47617999870,
+          "job_id": 145982447253,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "qton",
+      "pr": 24,
+      "url": "https://github.com/elon00/qton/pull/24",
+      "head": "51ed79e27868560d92ec2e494beff1139680c11f",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Security",
+          "run_id": 47400101308,
+          "job_id": 145275919356,
+          "failed_steps": [
+            "Production dependency audit"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47400101522,
+          "job_id": 145275919460,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47400101459,
+          "job_id": 145361792550,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "Quantum-Project1",
+      "pr": 12,
+      "url": "https://github.com/elon00/Quantum-Project1/pull/12",
+      "head": "52e58e295a5696691a37dbc373ae86e613eb6d15",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "CI/CD Pipeline",
+          "run_id": 47400474206,
+          "job_id": 145277238112,
+          "failed_steps": [
+            "Lint with flake8"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47400473605,
+          "job_id": 145277233799,
+          "failed_steps": [
+            "Python Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "Quantum-Project2",
+      "pr": 15,
+      "url": "https://github.com/elon00/Quantum-Project2/pull/15",
+      "head": "48fb88abb2de0d8b5b1136df2d29fad3e5ffc54a",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "CI/CD Pipeline",
+          "run_id": 47402369241,
+          "job_id": 145283868801,
+          "failed_steps": [
+            "Set up Python 3.9"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "quantum-ppts",
+      "pr": 8,
+      "url": "https://github.com/elon00/quantum-ppts/pull/8",
+      "head": "f7f4ae09a9eb7844e528306645eaf6e84811bcc2",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "CI",
+          "run_id": 47400460358,
+          "job_id": 145277185299,
+          "failed_steps": [
+            "Validate notebooks"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "solutionai",
+      "pr": 11,
+      "url": "https://github.com/elon00/solutionai/pull/11",
+      "head": "e2d694bb14c78cd5c31580cb844388fda5292c58",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "CI/CD Pipeline",
+          "run_id": 47428768824,
+          "job_id": 145376184816,
+          "failed_steps": [
+            "Run tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "solving_dwave.ipynb.",
+      "pr": 6,
+      "url": "https://github.com/elon00/solving_dwave.ipynb./pull/6",
+      "head": "b9773995f5ed08c3697d69cb8cca4af6b1ec036e",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47754217651,
+          "job_id": 146413790855,
+          "failed_steps": [
+            "Run github/codeql-action/analyze@v3"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "uhi-icp-protocol",
+      "pr": 8,
+      "url": "https://github.com/elon00/uhi-icp-protocol/pull/8",
+      "head": "b0ecd57d6076463998a20c197340cfe17477da0a",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "One-Click UHI Reality Verification",
+          "run_id": 47447823401,
+          "job_id": 145441668177,
+          "failed_steps": [
+            "Verify real-world deployment gates (EXPECTED TO BLOCK until implementations exist)"
+          ]
+        },
+        {
+          "workflow": "Motoko Real Build (Zero Mainnet Cycles)",
+          "run_id": 47447823339,
+          "job_id": 145441667949,
+          "failed_steps": [
+            "Compile real Motoko and asset canisters"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "solving_dwave.ipynb",
+      "pr": 7,
+      "url": "https://github.com/elon00/solving_dwave.ipynb/pull/7",
+      "head": "bbfe44bc8616b7190a90feda2135f46df46a4ad1",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "CI",
+          "run_id": 47482507404,
+          "job_id": 145556489477,
+          "failed_steps": [
+            "Validate notebooks"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "uhi-celo-protocol",
+      "pr": 8,
+      "url": "https://github.com/elon00/uhi-celo-protocol/pull/8",
+      "head": "4dc459881fc1a229df1b134f9f5d45716b5dc1e3",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47618174917,
+          "job_id": 145983011462,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47618174975,
+          "job_id": 146004574634,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "techmonk",
+      "pr": 7,
+      "url": "https://github.com/elon00/techmonk/pull/7",
+      "head": "04cf16980f1b3dbc7dd8004a6e2677c50ac80db3",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA Reality Gate & Autonomous DevSecOps Pipeline",
+          "run_id": 47483609936,
+          "job_id": 145563974172,
+          "failed_steps": [
+            "Run Master Engine Reality Checks"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "vo-solutionai",
+      "pr": 7,
+      "url": "https://github.com/elon00/vo-solutionai/pull/7",
+      "head": "9e127257bfaa0af5be82c9df4fd00132df129306",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47618218592,
+          "job_id": 145983141012,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47618218596,
+          "job_id": 146026685595,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "simulation-theory",
+      "pr": 1,
+      "url": "https://github.com/elon00/simulation-theory/pull/1",
+      "head": "b5f035cef6d7f93caaaf68e9bb4a3a84ee09b01d",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA Reality Gate & CodeQL Verification",
+          "run_id": 47485946227,
+          "job_id": 145567494084,
+          "failed_steps": [
+            "Run Automated Smoke Test"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "xdc-launchpad",
+      "pr": 9,
+      "url": "https://github.com/elon00/xdc-launchpad/pull/9",
+      "head": "c7fbd658805791fc65c47ff066e17ae0093d1029",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47619201070,
+          "job_id": 145986191494,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47619200963,
+          "job_id": 146013984991,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "taler-presentation-999",
+      "pr": 6,
+      "url": "https://github.com/elon00/taler-presentation-999/pull/6",
+      "head": "88bf1caa7a37b043f19291a4efd920281c8a3692",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47632007851,
+          "job_id": 146026480880,
+          "failed_steps": [
+            "Run github/codeql-action/analyze@v3"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "alphasip-ai",
+      "pr": 7,
+      "url": "https://github.com/elon00/alphasip-ai/pull/7",
+      "head": "fe530ce8ad5121709b31c3b06d197975e8a90624",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47655141219,
+          "job_id": 146107043983,
+          "failed_steps": [
+            "Run Forge Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "algoflow-x402",
+      "pr": 7,
+      "url": "https://github.com/elon00/algoflow-x402/pull/7",
+      "head": "f3ec0fd070ac7b1d1beb302b7fd2de607a617c1b",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47655186737,
+          "job_id": 146099897056,
+          "failed_steps": [
+            "Python Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "assetforge-ai",
+      "pr": 6,
+      "url": "https://github.com/elon00/assetforge-ai/pull/6",
+      "head": "2e856633059d078294f3959d4cde5478f3fe9859",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47655524083,
+          "job_id": 146100925405,
+          "failed_steps": [
+            "Rust / Solana Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "crypto-token-bridge-run",
+      "pr": 7,
+      "url": "https://github.com/elon00/crypto-token-bridge-run/pull/7",
+      "head": "448d6645cd4d46628dfa9061f702a6a51bac7686",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "CodeQL Reality Check & Test Battery",
+          "run_id": 47577211363,
+          "job_id": 145853192757,
+          "failed_steps": [
+            "Set up job"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "crypto-token-bridge-kit",
+      "pr": 7,
+      "url": "https://github.com/elon00/crypto-token-bridge-kit/pull/7",
+      "head": "bb9bf32ac80aa97cb10452cfa5f4ae91f7eea9cc",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47577148371,
+          "job_id": 145852986730,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "CodeQL Reality Check & Test Battery",
+          "run_id": 47577148365,
+          "job_id": 145852986542,
+          "failed_steps": [
+            "Set up job"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47577148427,
+          "job_id": 145858910656,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "crypto-token-bridge-lens",
+      "pr": 7,
+      "url": "https://github.com/elon00/crypto-token-bridge-lens/pull/7",
+      "head": "ba3f6c7ff1899384a3d9f026c4e8aac06af0d46b",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "CodeQL Reality Check & Test Battery",
+          "run_id": 47577181105,
+          "job_id": 145853094447,
+          "failed_steps": [
+            "Set up job"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47577181084,
+          "job_id": 145853094534,
+          "failed_steps": [
+            "Node / Web3 Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47577181037,
+          "job_id": 145896644002,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "crypto-token-bridge-gate",
+      "pr": 10,
+      "url": "https://github.com/elon00/crypto-token-bridge-gate/pull/10",
+      "head": "68f72442ccf0884a600f2b0aa17395e4640cdd2d",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47577116172,
+          "job_id": 145852883802,
+          "failed_steps": [
+            "Python Tests"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47577116160,
+          "job_id": 145862128574,
+          "failed_steps": [
+            "Lint & Syntax Check"
+          ]
+        },
+        {
+          "workflow": "CodeQL Reality Check & Test Battery",
+          "run_id": 47577116135,
+          "job_id": 145852883433,
+          "failed_steps": [
+            "Set up job"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "ethmumbai-governance-timelock-ai",
+      "pr": 6,
+      "url": "https://github.com/elon00/ethmumbai-governance-timelock-ai/pull/6",
+      "head": "6f7fad9f983afcf440515216bf10b80621aaef58",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "dApp Production Baseline CI",
+          "run_id": 47585590266,
+          "job_id": 145879722383,
+          "failed_steps": [
+            "Install Foundry (if Solidity contracts present)"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "india-sovereign-ai",
+      "pr": 10,
+      "url": "https://github.com/elon00/india-sovereign-ai/pull/10",
+      "head": "385e06b8fe4696269b719dd3de5e9e605f40a460",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "India prototype verification",
+          "run_id": 47596353837,
+          "job_id": 145914142697,
+          "failed_steps": [
+            "Run python .technical-guard/tools/security_guard.py scan --repo . --report .qmoosa/secret-scan.json"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47596353888,
+          "job_id": 145914143173,
+          "failed_steps": [
+            "Python Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "jarsol-web4-automaton",
+      "pr": 20,
+      "url": "https://github.com/elon00/jarsol-web4-automaton/pull/20",
+      "head": "5016ffb0170e9fc2821c13a22d5229ca45880014",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "JarSol Reality-First CI",
+          "run_id": 47598542793,
+          "job_id": 145921200034,
+          "failed_steps": [
+            "Audit production dependencies"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "martins-algorithm",
+      "pr": 13,
+      "url": "https://github.com/elon00/martins-algorithm/pull/13",
+      "head": "07bda0e720d733be502af11edd1ec22e3aec2901",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "Martin Web4 CI/CD Pipeline",
+          "run_id": 47604300129,
+          "job_id": 145939294192,
+          "failed_steps": [
+            "🧪 Run Master Pipeline"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "mother-teresa-ai",
+      "pr": 11,
+      "url": "https://github.com/elon00/mother-teresa-ai/pull/11",
+      "head": "2b0c3f974c79dec31b40ed97f403b5f39fe78736",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "CodeQL Reality Check & Test Battery",
+          "run_id": 47606981473,
+          "job_id": 145947714751,
+          "failed_steps": [
+            "Set up job"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47606981377,
+          "job_id": 145947714418,
+          "failed_steps": [
+            "Python Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "Moolnivashi-AI",
+      "pr": 7,
+      "url": "https://github.com/elon00/Moolnivashi-AI/pull/7",
+      "head": "9e3270e06613c928db9c289375eec072e3113ffd",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA Reality Gate & Autonomous DevSecOps Pipeline",
+          "run_id": 47606448277,
+          "job_id": 145958157083,
+          "failed_steps": [
+            "Run Master Engine Reality Checks"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "pensionquantum-ai",
+      "pr": 7,
+      "url": "https://github.com/elon00/pensionquantum-ai/pull/7",
+      "head": "ee50f5508f4f2d118243f52e9b4c6ea6f31f9678",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47612852479,
+          "job_id": 145966218923,
+          "failed_steps": [
+            "Rust / Solana Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "pope-ai",
+      "pr": 11,
+      "url": "https://github.com/elon00/pope-ai/pull/11",
+      "head": "bb6f986ba6f3d1c38cb85c103d2b61e34cc21c43",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "CodeQL Reality Check & Test Battery",
+          "run_id": 47613935351,
+          "job_id": 145969654291,
+          "failed_steps": [
+            "Set up job"
+          ]
+        },
+        {
+          "workflow": "QMOOSA CodeQL & Reality Gate",
+          "run_id": 47613935359,
+          "job_id": 145969654651,
+          "failed_steps": [
+            "Python Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "scstobcminority-ai",
+      "pr": 12,
+      "url": "https://github.com/elon00/scstobcminority-ai/pull/12",
+      "head": "8079ba41d3ade8fa626bbe93064286470d83afdb",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "SCSTOBCMinority AI CI",
+          "run_id": 47676368955,
+          "job_id": 146167043125,
+          "failed_steps": [
+            "Run node scripts/check-branding.mjs"
+          ]
+        },
+        {
+          "workflow": "Autonomous One-Click Reality Check",
+          "run_id": 47676368916,
+          "job_id": 146167042374,
+          "failed_steps": [
+            "Run safe project quality gates"
+          ]
+        },
+        {
+          "workflow": "Global Production Readiness",
+          "run_id": 47676369004,
+          "job_id": 146167967712,
+          "failed_steps": [
+            "Node Tests"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "uhi-algorand-protocol",
+      "pr": 7,
+      "url": "https://github.com/elon00/uhi-algorand-protocol/pull/7",
+      "head": "3a1457bd7591567daa40e979471bba8f282e5d40",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "QMOOSA Reality Gate & Autonomous DevSecOps Pipeline",
+          "run_id": 47689188046,
+          "job_id": 146208252851,
+          "failed_steps": [
+            "Run Master Engine Reality Checks"
+          ]
+        }
+      ]
+    },
+    {
+      "repo": "zimbabwe-sovereign-ai",
+      "pr": 16,
+      "url": "https://github.com/elon00/zimbabwe-sovereign-ai/pull/16",
+      "head": "9a14026415a66798bef590aad67dd19a8b766ea6",
+      "ci_state": "ACTIONS_BLOCKED",
+      "scope": "Project-specific source, integration or release-evidence review still required",
+      "failure_evidence": [
+        {
+          "workflow": "dApp Production Baseline CI",
+          "run_id": 47695428922,
+          "job_id": 146227186741,
+          "failed_steps": [
+            "Install Foundry (if Solidity contracts present)"
+          ]
+        }
+      ]
+    }
+  ]
+}
