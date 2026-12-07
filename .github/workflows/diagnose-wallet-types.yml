@@ -1,0 +1,58 @@
+name: Diagnose document wallet dependency types
+
+on:
+  pull_request:
+    paths:
+      - "tools/production_remediation/inspect_wallet_types.mjs"
+      - ".github/workflows/diagnose-wallet-types.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  inspect-types:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Materialize the audited document dApp snapshot
+        run: |
+          mkdir -p "$RUNNER_TEMP/docverify-inspection"
+          git -C "$RUNNER_TEMP/docverify-inspection" init -q
+          git -C "$RUNNER_TEMP/docverify-inspection" remote add origin https://github.com/elon00/DocumentVerification999.git
+          git -C "$RUNNER_TEMP/docverify-inspection" fetch --depth=1 origin beaac3f418975377219e5f5cf2e106ef1103b428
+          git -C "$RUNNER_TEMP/docverify-inspection" checkout --detach FETCH_HEAD
+      - name: Install dependency declarations without lifecycle scripts
+        working-directory: ${{ runner.temp }}/docverify-inspection
+        run: |
+          if [ -f package-lock.json ]; then npm ci --ignore-scripts; else npm install --ignore-scripts; fi
+      - name: Inspect exact dependency versions and declaration inheritance
+        working-directory: ${{ runner.temp }}/docverify-inspection
+        run: node "$GITHUB_WORKSPACE/tools/production_remediation/inspect_wallet_types.mjs"
+      - name: Inspect resolved nested Aptos wallet standard
+        working-directory: ${{ runner.temp }}/docverify-inspection
+        run: |
+          node - <<'JS'
+          const fs=require("fs"), path=require("path");
+          const root="node_modules/@aptos-labs/wallet-adapter-core/node_modules/@aptos-labs/wallet-standard";
+          console.log("NESTED_MANIFEST",fs.readFileSync(path.join(root,"package.json"),"utf8"));
+          function visit(dir) {
+            for(const item of fs.readdirSync(dir,{withFileTypes:true})) {
+              if(item.name==="node_modules") continue;
+              const full=path.join(dir,item.name);
+              if(item.isDirectory()) visit(full);
+              else if(item.name.endsWith(".d.ts")) {
+                const text=fs.readFileSync(full,"utf8");
+                if(/AptosWallet|WalletWithRequiredFeatures|WalletWithFeatures/.test(text))
+                  console.log("NESTED_DECLARATION",full,text.slice(0,18000));
+              }
+            }
+          }
+          visit(root);
+          JS

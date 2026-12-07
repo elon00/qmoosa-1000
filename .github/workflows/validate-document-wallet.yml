@@ -1,0 +1,40 @@
+name: Validate document wallet dependency repair
+on:
+  pull_request:
+    paths:
+      - "tools/production_remediation/validate_document_wallet.mjs"
+      - ".github/workflows/validate-document-wallet.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: document-wallet-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build-candidate:
+    runs-on: macos-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Fetch the exact audited Aptos dApp source
+        run: |
+          git init -q "$RUNNER_TEMP/docverify-candidate"
+          git -C "$RUNNER_TEMP/docverify-candidate" remote add origin https://github.com/elon00/DocumentVerification999.git
+          git -C "$RUNNER_TEMP/docverify-candidate" fetch --depth=1 origin beaac3f418975377219e5f5cf2e106ef1103b428
+          git -C "$RUNNER_TEMP/docverify-candidate" checkout --detach FETCH_HEAD
+      - name: Execute compatible wallet dependency candidate and real build
+        working-directory: ${{ runner.temp }}/docverify-candidate
+        run: node "$GITHUB_WORKSPACE/tools/production_remediation/validate_document_wallet.mjs"
+      - name: Retain complete build and audit evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: document-wallet-build-evidence
+          path: production-document-results/
+          if-no-files-found: error
+          retention-days: 30

@@ -1,0 +1,83 @@
+name: Execute production source remediation
+
+on:
+  pull_request:
+    paths:
+      - "tools/production_remediation/**"
+      - ".github/workflows/production-remediation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-source-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  plan:
+    if: github.repository_owner == 'elon00' && (github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository)
+    runs-on: macos-latest
+    outputs:
+      shards: ${{ steps.plan.outputs.shards }}
+      has_work: ${{ steps.plan.outputs.has_work }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 2
+      - id: plan
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_ACTION: ${{ github.event.action }}
+        run: |
+          python - <<'PY'
+          import json, math, os
+          from pathlib import Path
+          data = json.loads(Path("tools/production_remediation/manifest.json").read_text())
+          import subprocess
+          changed = subprocess.run(["git", "diff", "--name-only", "HEAD^", "HEAD"], capture_output=True, text=True)
+          relevant = lambda p: p.startswith("tools/production_remediation/templates/") or p in {
+              "tools/production_remediation/runner.py",
+              "tools/production_remediation/manifest.json",
+              "tools/production_remediation/sovereign-reference.json",
+              ".github/workflows/production-remediation.yml",
+          }
+          has_work = os.environ["EVENT_NAME"] == "workflow_dispatch" or os.environ.get("EVENT_ACTION") != "synchronize" or changed.returncode != 0 or any(relevant(p) for p in changed.stdout.splitlines())
+          matrix = list(range(math.ceil(len(data["repositories"]) / data["shard_size"]))) if has_work else [0]
+          print("Source validation required:", has_work, "; latest changed paths:", changed.stdout.splitlines())
+          with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+              output.write("shards=" + json.dumps(matrix) + "\n")
+              output.write("has_work=" + str(has_work).lower() + "\n")
+          PY
+
+  validate:
+    if: needs.plan.outputs.has_work == 'true'
+    needs: plan
+    runs-on: macos-latest
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install fixed validation tools
+        run: python -m pip install pytest==9.1.1 ruff==0.16.2 cryptography==51.0.1
+      - name: Execute source repairs and full Python suites
+        run: python tools/production_remediation/runner.py --shard "${{ matrix.shard }}"
+      - name: Preserve complete validation and proposed patch evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: production-source-shard-${{ matrix.shard }}
+          path: production-results/
+          if-no-files-found: error
+          retention-days: 30
