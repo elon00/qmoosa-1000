@@ -12,7 +12,7 @@ permissions:
 
 concurrency:
   group: production-source-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   plan:
@@ -20,22 +20,40 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       shards: ${{ steps.plan.outputs.shards }}
+      has_work: ${{ steps.plan.outputs.has_work }}
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 2
       - id: plan
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          EVENT_ACTION: ${{ github.event.action }}
         run: |
           python - <<'PY'
           import json, math, os
           from pathlib import Path
           data = json.loads(Path("tools/production_remediation/manifest.json").read_text())
-          matrix = list(range(math.ceil(len(data["repositories"]) / data["shard_size"])))
+          import subprocess
+          changed = subprocess.run(["git", "diff", "--name-only", "HEAD^", "HEAD"], capture_output=True, text=True)
+          relevant = lambda p: p.startswith("tools/production_remediation/templates/") or p in {
+              "tools/production_remediation/runner.py",
+              "tools/production_remediation/manifest.json",
+              "tools/production_remediation/sovereign-reference.json",
+              ".github/workflows/production-remediation.yml",
+          }
+          has_work = os.environ["EVENT_NAME"] == "workflow_dispatch" or os.environ.get("EVENT_ACTION") != "synchronize" or changed.returncode != 0 or any(relevant(p) for p in changed.stdout.splitlines())
+          matrix = list(range(math.ceil(len(data["repositories"]) / data["shard_size"]))) if has_work else [0]
+          print("Source validation required:", has_work, "; latest changed paths:", changed.stdout.splitlines())
           with open(os.environ["GITHUB_OUTPUT"], "a") as output:
               output.write("shards=" + json.dumps(matrix) + "\n")
+              output.write("has_work=" + str(has_work).lower() + "\n")
           PY
 
   validate:
+    if: needs.plan.outputs.has_work == 'true'
     needs: plan
     runs-on: ubuntu-latest
     timeout-minutes: 35
