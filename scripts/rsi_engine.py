@@ -26,12 +26,17 @@ def run_cycle() -> int:
         return 1
 
     rea = json.loads(rea_file.read_text(encoding="utf-8"))
+    required_keys = ("error_count", "warning_count", "sources", "digest")
+    missing = [k for k in required_keys if k not in rea]
+    if missing or not isinstance(rea["error_count"], int) or not isinstance(rea["warning_count"], int) or not isinstance(rea["sources"], int) or not isinstance(rea["digest"], str) or not rea["digest"]:
+        print(f"RSI v2 FAIL: incomplete or malformed REA_ANALYSIS.json (missing={missing})")
+        return 1
     prev = json.loads(diag_file.read_text(encoding="utf-8")) if diag_file.exists() else {}
 
-    err_count = int(rea.get("error_count", 0))
-    warn_count = int(rea.get("warning_count", 0))
-    src_count = int(rea.get("sources", 0))
-    digest = str(rea.get("digest", ""))
+    err_count = rea["error_count"]
+    warn_count = rea["warning_count"]
+    src_count = rea["sources"]
+    digest = rea["digest"]
 
     prev_err = prev.get("error_count")
     prev_warn = prev.get("warning_count")

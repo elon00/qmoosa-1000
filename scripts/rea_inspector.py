@@ -7,7 +7,6 @@ Exits non-zero ONLY on genuine syntax/parse errors or Lean `sorry` stubs.
 """
 from __future__ import annotations
 
-import ast
 import datetime as dt
 import hashlib
 import json
@@ -144,7 +143,7 @@ def inspect() -> int:
         try:
             text = p.read_text(encoding="utf-8")
         except UnicodeDecodeError as exc:
-            warnings.append({"file": rel, "kind": "non_utf8_source", "detail": str(exc)})
+            errors.append({"file": rel, "kind": "non_utf8_source", "detail": str(exc)})
             continue
 
         if p.suffix.lower() == ".py":
